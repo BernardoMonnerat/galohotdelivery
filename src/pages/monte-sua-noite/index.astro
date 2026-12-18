@@ -1,0 +1,15 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import TopoPagina from "@/components/TopoPagina.astro";
+import MonteSuaNoite from "@/components/MonteSuaNoite";
+---
+<Layout
+  title="Monte sua noite de sushi | quantas peças pedir | Galo Hot Cordeiro"
+  description="Diga quantas pessoas, quanta fome e o estilo: o site da Galo Hot sugere os combos certos, com bebida e preço por pessoa. Delivery de sushi em Cordeiro – RJ."
+  trilha={[{ nome: "Monte sua noite", url: "/monte-sua-noite/" }]}
+>
+  <TopoPagina jp="今夜" leitura="kon'ya · hoje à noite" titulo="Monte sua noite de sushi" intro="Três perguntas e a gente sugere os combos certos para a sua mesa, com o preço por pessoa." vermelho={1} />
+  <section class="mx-auto max-w-7xl px-5 py-14 sm:py-20">
+    <MonteSuaNoite client:load />
+  </section>
+</Layout>

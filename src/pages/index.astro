@@ -1,0 +1,163 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import HeroJapones from "@/components/HeroJapones.astro";
+import Esteira from "@/components/Esteira";
+import MonteSuaNoite from "@/components/MonteSuaNoite";
+import Produtos from "@/components/Produtos";
+import Instagram from "@/components/Instagram";
+import { CATEGORIAS, porSlug, capaDe } from "@/data/categorias";
+import { SITE, FAQ, RODIZIO, MENOR_COMBO, waLink, brl } from "@/data/site";
+
+const faqLd = { "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.p, acceptedAnswer: { "@type": "Answer", text: f.r } })) };
+const FAIXA = ["寿司 sushi", "巻き maki", "刺身 sashimi", "手巻き temaki", "天ぷら empanado", "ガロ・ホット galo hot", "熱々 quentinho", "鮭 salmão", "海老 camarão"];
+const passos = [
+  { jp: "一", t: "Escolha", d: "Pegue um prato da esteira, um combo pronto, monte o seu peça por peça ou deixe o site sugerir sua noite." },
+  { jp: "二", t: "Confira", d: "Seu pedido aparece com o subtotal. Escolha entrega ou retirada e a forma de pagamento." },
+  { jp: "三", t: "Envie", d: "O pedido vai pronto e organizado para o WhatsApp da Galo Hot, que confirma a taxa e o tempo." },
+];
+// mosaico: as categorias principais em cartões grandes, as outras menores
+const MOSAICO = ["combos", "hot-roll", "uramaki", "joe", "temaki", "niguiri-e-sashimi", "harumaki", "porcoes"].map(porSlug);
+const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
+---
+<Layout
+  title="Galo Hot | Restaurante japonês e delivery de sushi em Cordeiro – RJ"
+  description={`Galo Hot (ガロ・ホット): hot rolls, combos, temakis e rodízio em Cordeiro – RJ. Peça pelo site, delivery de quinta a domingo das 18h30 às 23h. Combos a partir de ${brl(MENOR_COMBO)}.`}
+  schema={[faqLd]}
+  menuCompleto
+>
+  <HeroJapones />
+
+  <!-- faixa de palavras japonesas correndo -->
+  <div aria-hidden="true" class="overflow-hidden border-y border-primary/30 bg-botao py-3 text-white">
+    <div class="faixa-jp flex w-max gap-10 whitespace-nowrap font-jp text-xl font-bold">
+      {[...FAIXA, ...FAIXA].map((p) => <span>{p.split(" ")[0]} <span class="font-sans text-sm font-semibold uppercase tracking-widest text-white">{p.split(" ").slice(1).join(" ")}</span> <span class="ml-8 text-black/40">●</span></span>)}
+    </div>
+  </div>
+
+  <!-- MOSAICO DE CATEGORIAS -->
+  <section class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow reveal">Cardápio · <span class="font-jp tracking-[.3em]">お品書き</span></p>
+          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">O que vai ser<br /><span class="text-primary">hoje?</span></h2>
+        </div>
+        <a href="/cardapio/" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Cardápio completo →</a>
+      </div>
+      <ul class="mosaico mt-10 grid auto-rows-[180px] grid-cols-2 gap-3 sm:auto-rows-[220px] md:grid-cols-4 md:gap-4">
+        {MOSAICO.map((c, i) => (
+          <li class={i === 0 ? "col-span-2 row-span-2" : i === 1 ? "md:row-span-2" : ""}>
+            <a href={`/cardapio/${c.slug}/`} class="group relative block size-full overflow-hidden rounded-3xl border border-border">
+              <img src={i === 0 ? capaDe(c).replace("/fotos/", "/fotos-g/") : capaDe(c)} alt="" loading="lazy" decoding="async" width={i === 0 ? 900 : 480} height={i === 0 ? 900 : 480} class="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-110" />
+              <span class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/10 transition group-hover:via-black/10"></span>
+              <span aria-hidden="true" class={`vertical absolute right-4 top-4 font-jp font-black text-white/90 drop-shadow-lg transition duration-500 group-hover:text-primary ${i === 0 ? "text-5xl" : "text-2xl"}`}>{c.jp}</span>
+              <span class="absolute bottom-4 left-5 right-14">
+                <span class={`block font-display leading-none ${i === 0 ? "text-4xl sm:text-5xl" : "text-xl sm:text-2xl"}`}>{c.titulo}</span>
+                <span class="mt-1 block text-xs text-white/70">{c.itens.length} opções · a partir de {brl(Math.min(...c.itens.map((x) => x.preco)))}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- ESTEIRA (21st.dev: sushi-conveyor-menu) -->
+  <section id="esteira" class="scroll-mt-[68px] border-y border-border">
+    <Esteira client:visible />
+  </section>
+
+  <!-- MONTE SUA NOITE -->
+  <section id="noite" class="ondas relative scroll-mt-[68px] overflow-hidden py-16 sm:py-24">
+    <p aria-hidden="true" class="vertical pointer-events-none absolute -left-4 top-6 whitespace-nowrap font-jp text-[clamp(5rem,12vw,10rem)] font-black leading-none text-primary/10">今夜</p>
+    <div class="relative mx-auto max-w-7xl px-5">
+      <p class="eyebrow reveal">Monte sua noite · <span class="font-jp tracking-[.3em]">今夜のおすすめ</span></p>
+      <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">Não sabe quanto pedir?<br /><span class="text-primary">A gente monta.</span></h2>
+      <p class="reveal mt-4 max-w-xl text-muted-foreground">Quantas pessoas, quanta fome e qual estilo: o site sugere os combos certos, com bebida e preço por pessoa.</p>
+      <div class="mt-12"><MonteSuaNoite client:visible /></div>
+    </div>
+  </section>
+
+  <!-- NOVIDADES -->
+  <section class="border-t border-border py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow">Novidades · <span class="font-jp tracking-[.3em]">新作</span></p>
+          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">Acabou de chegar</h2>
+        </div>
+        <a href="/cardapio/novidades/" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Todas as novidades →</a>
+      </div>
+      <div class="mt-10"><Produtos client:visible itens={novidades} kanji="新作" /></div>
+    </div>
+  </section>
+
+  <!-- RODÍZIO -->
+  <section class="relative overflow-hidden border-y border-border">
+    <img src="/instagram/salao.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" class="absolute inset-0 size-full scale-105 object-cover opacity-30 blur-[2px]" />
+    <div class="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/40"></div>
+    <div class="relative mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:py-24 lg:grid-cols-[1fr_auto]">
+      <div>
+        <p class="eyebrow">Rodízio no salão · <span class="font-jp tracking-[.3em]">食べ放題</span></p>
+        <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">{SITE.rodizioDias},<br /><span class="text-primary">à vontade.</span></h2>
+        <p class="mt-4 text-white/80">A partir de {brl(RODIZIO[0].preco)} no Trade Center de Cordeiro.</p>
+        <a href="/rodizio/" class="mt-6 inline-block rounded-full bg-botao px-7 py-4 font-semibold text-white">Ver opções do rodízio</a>
+      </div>
+      <p aria-hidden="true" class="vertical hidden whitespace-nowrap font-jp text-[9rem] font-black leading-none text-primary/80 lg:block">食べ放題</p>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM (21st.dev: window-grid) -->
+  <section class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow">Instagram</p>
+          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">@galohotdelivery</h2>
+        </div>
+        <a href={SITE.instagram} target="_blank" rel="noopener" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Seguir no Instagram</a>
+      </div>
+      <div class="mt-10"><Instagram client:visible /></div>
+    </div>
+  </section>
+
+  <!-- COMO PEDIR -->
+  <section class="bg-black/40 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <p class="eyebrow reveal">Como pedir</p>
+      <h2 class="mt-3 font-display text-5xl md:text-6xl">Três passos</h2>
+      <ol class="swipe mt-10 grid gap-6 md:grid-cols-3">
+        {passos.map((p) => (
+          <li class="relative overflow-hidden rounded-3xl border border-border bg-card p-7">
+            <span aria-hidden="true" class="absolute -right-2 -top-6 font-jp text-[8rem] font-black leading-none text-primary/15">{p.jp}</span>
+            <h3 class="relative font-display text-3xl">{p.t}</h3>
+            <p class="relative mt-2 text-muted-foreground">{p.d}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- DÚVIDAS -->
+  <section class="py-16 sm:py-24">
+    <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1.3fr]">
+      <div>
+        <p class="eyebrow">Dúvidas</p>
+        <h2 class="mt-3 font-display text-5xl md:text-6xl">Perguntas<br /><span class="text-primary">frequentes</span></h2>
+        <p class="mt-5 text-white/80">{SITE.endereco} · {SITE.cidade} – {SITE.uf}</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="rounded-full bg-[#25d366] px-6 py-3 font-semibold text-black">WhatsApp {SITE.telefoneVisivel}</a>
+          <a href="/onde-estamos/" class="rounded-full border border-white/20 px-6 py-3 font-semibold transition hover:border-primary hover:text-primary">Como chegar</a>
+        </div>
+      </div>
+      <div class="divide-y divide-border border-y border-border">
+        {FAQ.map((f) => (
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-medium"><h3>{f.p}</h3><span class="text-2xl text-primary transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+            <p class="mt-3 text-muted-foreground">{f.r}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@import "./fontes.css";
+@import "./fonte-jp.css";
+
+/* O componente da esteira usa as variantes dark:; o site é sempre escuro (classe .dark no <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Paleta da Galo Hot, tirada do logo: sol vermelho, preto e branco-creme. */
+@theme {
+  --color-primary: #fc2420;
+  /* fundo dos botões com texto branco: vermelho um pouco mais escuro para dar contraste (5,3:1) */
+  --color-botao: #d41a15;
+  --color-background: #09090b;
+  --color-foreground: #fcfbf0;
+  --color-card: #141416;
+  --color-card-foreground: #fcfbf0;
+  --color-muted: #232326;
+  --color-muted-foreground: #a8a6a0;
+  --color-border: #2b2b2f;
+  --color-ring: #fc2420;
+  --color-chart-1: #f5f1e6;
+  --color-chart-2: #f2c14e;
+  --color-chart-3: #ff7a3d;
+  --color-chart-4: #fc2420;
+  --color-chart-5: #a3121a;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat Variable", ui-sans-serif, sans-serif;
+  --font-jp: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-background); color: var(--color-foreground); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-primary); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
+
+.font-display { font-weight: 800; letter-spacing: -.01em; text-transform: uppercase; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; color: var(--color-primary); }
+.vertical { writing-mode: vertical-rl; }
+
+/* ondas japonesas (seigaiha) do fundo do logo */
+.ondas {
+  background-color: var(--color-background);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1.2'%3E%3Cpath d='M0 30a30 30 0 0 1 60 0M10 30a20 20 0 0 1 40 0M20 30a10 10 0 0 1 20 0'/%3E%3Cpath d='M-30 15a30 30 0 0 1 60 0M-20 15a20 20 0 0 1 40 0M-10 15a10 10 0 0 1 20 0M30 15a30 30 0 0 1 60 0M40 15a20 20 0 0 1 40 0M50 15a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ---------- Abertura: ガロ・ホット gigante ---------- */
+.jp-grande { font-size: clamp(4.2rem, 15.5vw, 13.5rem); }
+.jp-titulo { gap: .02em; }
+.jp-letra {
+  display: inline-block; position: relative;
+  color: transparent; -webkit-text-stroke: .018em var(--color-foreground);
+  background: linear-gradient(var(--color-foreground), var(--color-foreground)) no-repeat top / 100% 0%;
+  -webkit-background-clip: text; background-clip: text;
+  opacity: 0; transform: translateY(.35em) scale(.85); filter: blur(12px);
+  animation: letraEntra .9s cubic-bezier(.2,.8,.2,1) forwards, letraTinta 1s cubic-bezier(.6,0,.2,1) forwards;
+  animation-delay: calc(var(--i) * .16s), calc(.9s + var(--i) * .16s);
+  text-shadow: none;
+}
+.jp-hot { -webkit-text-stroke-color: var(--color-primary); background-image: linear-gradient(#ff4a3a, var(--color-primary)); }
+.jp-titulo:not(.pronto) .jp-letra, .jp-titulo:not(.pronto) .jp-ponto { animation-play-state: paused; }
+.jp-ponto { display: inline-block; width: .14em; height: .14em; margin: 0 .16em; border-radius: 50%; background: var(--color-foreground); opacity: 0; transform: scale(0); animation: pontoEntra .5s cubic-bezier(.3,1.6,.5,1) forwards; animation-delay: calc(.9s + var(--i) * .16s); }
+@keyframes pontoEntra { to { opacity: 1; transform: none; } }
+@keyframes letraEntra { to { opacity: 1; transform: none; filter: none; } }
+@keyframes letraTinta { to { background-size: 100% 100%; } }
+/* depois de pintadas, um brilho passa pelas letras 3 vezes. Só "transform" anima (não repinta as letras gigantes). */
+.jp-titulo { position: relative; overflow: hidden; padding: .06em .04em; margin: -.06em -.04em; }
+.jp-titulo::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 45%; pointer-events: none; mix-blend-mode: overlay;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / .55) 50%, transparent);
+  transform: translateX(-120%); animation: brilho 5s ease-in-out 3.2s 3; will-change: transform;
+}
+@keyframes brilho { 0% { transform: translateX(-120%); } 40%, 100% { transform: translateX(260%); } }
+.jp-sub { opacity: 0; animation: sobe .8s ease 1.9s forwards; }
+.jp-palavra { animation: palavra .7s cubic-bezier(.2,.8,.2,1); }
+.jp-palavra-pt { animation: sobe .7s ease .15s both; }
+@keyframes palavra { from { opacity: 0; transform: translateY(.4em) rotateX(70deg); filter: blur(6px); } }
+@keyframes sobe { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.sol { opacity: .9; animation: solNasce 2.2s cubic-bezier(.2,.8,.2,1) both; }
+.sol svg { opacity: .55; animation: solPulsa 6s ease-in-out 2.2s infinite; }
+@keyframes solNasce { from { opacity: 0; transform: translate(-50%, -10%) scale(.8); } }
+@keyframes solPulsa { 50% { opacity: .7; transform: scale(1.03); } }
+
+/* faixa que corre com palavras japonesas */
+.faixa-jp { animation: corre 40s linear infinite; }
+@keyframes corre { to { transform: translateX(-50%); } }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+.galo-toast { position: fixed; left: 50%; top: 80px; z-index: 70; transform: translate(-50%, 0); background: var(--color-foreground); color: #000; padding: .7rem 1.1rem; border-radius: 999px; font-size: .85rem; font-weight: 600; box-shadow: 0 12px 30px -10px rgb(0 0 0 / .6); animation: toastIn .3s ease; transition: opacity .4s, transform .4s; max-width: 90vw; text-align: center; }
+.galo-toast.out { opacity: 0; transform: translate(-50%, 10px); }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, 10px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .jp-letra, .jp-ponto, .jp-sub, .sol, .jp-palavra, .jp-palavra-pt { animation: none !important; opacity: 1; transform: none; filter: none; background-size: 100% 100%; }
+  .jp-titulo::after, .sol svg, .faixa-jp { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Esteira (21st.dev) com a tipografia da Galo Hot */
+[data-slot="sushi-conveyor-menu"] h2 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: clamp(2.2rem, 4.6vw, 4rem); line-height: .95; letter-spacing: -.01em; }
+[data-slot="sushi-conveyor-menu"] p.uppercase { color: var(--color-primary); font-weight: 700; }
+[data-slot="sushi-conveyor-menu"] [data-chip] { font-size: 12px; }
+
+/* ---------- Celular: listas viram faixas de arrastar para o lado ---------- */
+.swipe-hint { display: none; }
+@media (max-width: 639px) {
+  .swipe {
+    display: flex !important; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: -1.25rem; padding: .25rem 1.25rem 1rem; scroll-padding-inline: 1.25rem;
+    scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * { flex: 0 0 82%; scroll-snap-align: start; }
+  .swipe-rows {
+    display: grid !important; grid-auto-flow: column; grid-template-rows: repeat(3, auto); grid-auto-columns: 88%;
+    gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: -1.25rem; padding: .25rem 1.25rem 1rem; scroll-padding-inline: 1.25rem;
+    scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .swipe-rows::-webkit-scrollbar { display: none; }
+  .swipe-rows > * { scroll-snap-align: start; }
+  .swipe-hint { display: flex; align-items: center; gap: .4rem; margin-top: .5rem; font-size: .75rem; color: var(--color-muted-foreground); }
+  .swipe-hint::after { content: "→"; color: var(--color-primary); animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 50% { transform: translateX(5px); } }
+}
+
+/* item do menu da página atual */
+[data-nav][data-atual] { color: var(--color-primary); }
+[data-nav][data-atual]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: var(--color-primary); }
+
+/* troca de página: a nova página nasce de um círculo vermelho, como o sol do logo */
+::view-transition-old(root) { animation: velha .5s ease both; }
+::view-transition-new(root) { animation: sol-abre .75s cubic-bezier(.7,0,.2,1) both; }
+@keyframes velha { to { opacity: .2; transform: scale(.97); } }
+@keyframes sol-abre { from { clip-path: circle(0% at 50% 55%); } to { clip-path: circle(140% at 50% 55%); } }
+::view-transition-group(root) { background: var(--color-primary); }
+
+/* ficha do prato */
+.ficha { animation: fichaSobe .45s cubic-bezier(.2,.8,.2,1); }
+.ficha-fundo { animation: aparece .3s ease; }
+@keyframes fichaSobe { from { transform: translateY(40px) scale(.97); opacity: 0; } }
+@keyframes aparece { from { opacity: 0; } }
+
+/* resultado do Monte sua noite */
+.noite-foto { animation: zoomSai 1.2s cubic-bezier(.2,.8,.2,1); }
+@keyframes zoomSai { from { transform: scale(1.15); filter: blur(6px); opacity: .4; } }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  .ficha, .ficha-fundo, .noite-foto { animation: none; }
+}

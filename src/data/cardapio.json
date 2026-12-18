@@ -1,0 +1,2196 @@
+{
+ "fonte": "galohot.menudino.com, lido em 17/12/2026",
+ "abas": [
+  {
+   "id": "combos",
+   "nome": "Combos",
+   "itens": [
+    {
+     "id": "48546580-69d9-4806-a0ec-068bfb60ffce",
+     "nome": "Combo Especial 45 peças",
+     "desc": "5 hossomaki filadélfia c/ crispy 5 hossomaki filadélfia c/ geleia de pimenta 5 uramaki filadélfia especial 2 niguiri salmão c/ raspas de limão 2 niguiri salmão maçaricado 4 joe c/ geleia de damasco 4 joe c/ teriyaki e cebolinha 4 sashimi salmão 10 hot filadélfia brinde 2 harumakis de sobremesa imagem ilustrativa",
+     "preco": 126.9,
+     "foto": "/fotos/48546580-69d9-4806-a0ec-068bfb60ffce.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 45
+    },
+    {
+     "id": "28fe594e-be0c-4535-b48b-53dd26df74eb",
+     "nome": "Combo 4 - 15 peças em Salmão",
+     "desc": "2 hossomaki 2 uramaki 2 niguiri 2 joe 2 sashimi 5 hot filadélfia harumaki",
+     "preco": 48.9,
+     "foto": "/fotos/28fe594e-be0c-4535-b48b-53dd26df74eb.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 15
+    },
+    {
+     "id": "55cb0f2f-c7d7-4ded-b504-e60045e1ff40",
+     "nome": "Combo 5 - 20 peças em Salmão",
+     "desc": "4 hossomaki 4 uramaki 2 niguiri 2 joe 2 sashimi 6 hot filadélfia harumaki",
+     "preco": 59.9,
+     "foto": "/fotos/55cb0f2f-c7d7-4ded-b504-e60045e1ff40.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 20
+    },
+    {
+     "id": "fbd73a3b-7efa-467a-97f3-bba4331d74f9",
+     "nome": "Combo 6 - 30 peças em Salmão",
+     "desc": "5 hossomaki 5 uramaki 5 niguiri 4 joe 5 sashimi 6 hot filadélfia harumaki",
+     "preco": 89.9,
+     "foto": "/fotos/fbd73a3b-7efa-467a-97f3-bba4331d74f9.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 30
+    },
+    {
+     "id": "4026af69-d3d8-4bdb-8d7a-dbf2c5ba8b00",
+     "nome": "Combo 7 - 40 peças em Salmão",
+     "desc": "8 hossomaki 8 uramaki 2 niguiri 5 joe 5 sashimi 12 hot filadélfia harumaki",
+     "preco": 116.9,
+     "foto": "/fotos/4026af69-d3d8-4bdb-8d7a-dbf2c5ba8b00.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 40
+    },
+    {
+     "id": "f9f7ffba-8f6a-4aa9-99de-4256625dde86",
+     "nome": "Combo 8 - 50 peças em Salmão",
+     "desc": "12 hossomaki 12 uramaki 2 niguiri 6 joe 5 sashimi 13 hot filadélfia harumaki",
+     "preco": 145.9,
+     "foto": "/fotos/f9f7ffba-8f6a-4aa9-99de-4256625dde86.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 50
+    },
+    {
+     "id": "b63e7f34-a51e-4b3c-9917-cd8a9919c3db",
+     "nome": "Combo 9 - 60 peças em Salmão",
+     "desc": "14 hossomaki 14 uramaki 2 niguiri 7 joe 5 sashimi 18 hot filadélfia harumaki",
+     "preco": 169.9,
+     "foto": "/fotos/b63e7f34-a51e-4b3c-9917-cd8a9919c3db.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 60
+    },
+    {
+     "id": "3840767a-f87e-4fec-919a-640d68133a18",
+     "nome": "Combo 10 - 70 peças em Salmão",
+     "desc": "16 hossomaki 16 uramaki 4 niguiri 7 joe 7 sashimi 20 hot filadélfia harumaki",
+     "preco": 199.9,
+     "foto": "/fotos/3840767a-f87e-4fec-919a-640d68133a18.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 70
+    },
+    {
+     "id": "0a809b9b-5051-4f7a-8580-3f7fa96ba61b",
+     "nome": "Combo 11 - 80 peças em Salmão",
+     "desc": "18 hossomaki 18 uramaki 5 niguiri 10 joe 5 sashimi 24 hot filadélfia harumaki",
+     "preco": 229.9,
+     "foto": "/fotos/0a809b9b-5051-4f7a-8580-3f7fa96ba61b.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 80
+    },
+    {
+     "id": "90150b99-6f47-4654-b16a-ca07938bdbe1",
+     "nome": "Combo 12 - 100 peças em Salmão",
+     "desc": "25 hossomaki 25 uramaki 5 niguiri 12 joe 10 sashimi 23 hot filadélfia harumaki",
+     "preco": 289.9,
+     "foto": "/fotos/90150b99-6f47-4654-b16a-ca07938bdbe1.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 100
+    },
+    {
+     "id": "37bfa23a-a201-4b25-ab99-5501df2fa5ca",
+     "nome": "Combo 13 - 150 peças em Salmão",
+     "desc": "40 hossomaki 40 uramaki 10 niguiri 10 joe 10 sashimi 40 hot filadélfia harumaki",
+     "preco": 429.9,
+     "foto": "/fotos/37bfa23a-a201-4b25-ab99-5501df2fa5ca.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 150
+    },
+    {
+     "id": "f19b2988-17b0-490c-b8fa-12f1c61dd6be",
+     "nome": "Combo 14 - 200 peças em Salmão",
+     "desc": "Hossomaki uramaki niguiri joe sashimi hot filadélfia harumaki",
+     "preco": 529.9,
+     "foto": "/fotos/f19b2988-17b0-490c-b8fa-12f1c61dd6be.webp",
+     "cat": "Combos em Salmão",
+     "pecas": 200
+    },
+    {
+     "id": "952134ae-5f9d-4dae-b8eb-93bfb9bf767b",
+     "nome": "Combo 30 peças + 10 Hot Extra",
+     "desc": "",
+     "preco": 109.9,
+     "foto": "/fotos/952134ae-5f9d-4dae-b8eb-93bfb9bf767b.webp",
+     "cat": "Combos Especiais",
+     "pecas": 30
+    },
+    {
+     "id": "7681571b-2c37-4052-aaf0-c7d56cb96c20",
+     "nome": "Combo 30 peças + Ceviche Salmão",
+     "desc": "",
+     "preco": 115.9,
+     "foto": "/fotos/7681571b-2c37-4052-aaf0-c7d56cb96c20.webp",
+     "cat": "Combos Especiais",
+     "pecas": 30
+    },
+    {
+     "id": "f01ca417-a8cb-4abe-93a9-646121cbe752",
+     "nome": "Combo Joe + Sashimi 35 peças",
+     "desc": "",
+     "preco": 119.9,
+     "foto": "/fotos/f01ca417-a8cb-4abe-93a9-646121cbe752.webp",
+     "cat": "Combos Especiais",
+     "pecas": 35
+    },
+    {
+     "id": "06fb752e-1eb5-48c8-891a-973800dec804",
+     "nome": "Combo Joe 20 peças + Hot 20 peças",
+     "desc": "",
+     "preco": 119.9,
+     "foto": "/fotos/06fb752e-1eb5-48c8-891a-973800dec804.webp",
+     "cat": "Combos Especiais",
+     "pecas": 20
+    },
+    {
+     "id": "ceae5b22-b57d-4f7e-8a19-1bea85ef8cf9",
+     "nome": "Combo Joe e Hot 20 peças",
+     "desc": "",
+     "preco": 62.9,
+     "foto": "/fotos/ceae5b22-b57d-4f7e-8a19-1bea85ef8cf9.webp",
+     "cat": "Combos Especiais",
+     "pecas": 20
+    },
+    {
+     "id": "f50f3faf-8434-41cc-ae39-ed203e20333b",
+     "nome": "Combo Joe Especial 35 peças",
+     "desc": "",
+     "preco": 119.9,
+     "foto": "/fotos/f50f3faf-8434-41cc-ae39-ed203e20333b.webp",
+     "cat": "Combos Especiais",
+     "pecas": 35
+    },
+    {
+     "id": "7be78dde-2b14-42ac-bf53-0fd6f2d5fe80",
+     "nome": "Joe 10 + Hossomaki 10 + Hot 10",
+     "desc": "",
+     "preco": 89.9,
+     "foto": null,
+     "cat": "Combos Especiais",
+     "pecas": null
+    },
+    {
+     "id": "8463298a-e37b-454a-bc14-11bc99224cec",
+     "nome": "Joe Teriyaki +10 Hot Filadélfia + Harumaki Salmão",
+     "desc": "",
+     "preco": 77.9,
+     "foto": null,
+     "cat": "Combos Especiais",
+     "pecas": null
+    },
+    {
+     "id": "819288b9-7698-4e78-8b89-598bb9e4677f",
+     "nome": "Temaki Filadélfia + Temaki Hot + 10 Hot Filadélfia",
+     "desc": "",
+     "preco": 99.9,
+     "foto": "/fotos/819288b9-7698-4e78-8b89-598bb9e4677f.webp",
+     "cat": "Combos Especiais",
+     "pecas": null
+    },
+    {
+     "id": "23d24268-b401-4fcf-8ea3-dbd0a5ad85bd",
+     "nome": "Combo Clara Medeiros",
+     "desc": "",
+     "preco": 109.9,
+     "foto": null,
+     "cat": "Combos Especiais",
+     "pecas": null
+    },
+    {
+     "id": "db17a34e-8229-4c7a-9c00-cca84bf888f0",
+     "nome": "Combo Hots",
+     "desc": "24 hots, 2 harumaki salmão, 2 harumaki camarão, 10 haruhot",
+     "preco": 105.9,
+     "foto": "/fotos/db17a34e-8229-4c7a-9c00-cca84bf888f0.webp",
+     "cat": "Combos Especiais",
+     "pecas": null
+    },
+    {
+     "id": "97a84205-76f9-47c8-97b6-7c1b4a265601",
+     "nome": "Combo de 100 peças Premium",
+     "desc": "",
+     "preco": 309.9,
+     "foto": "/fotos/97a84205-76f9-47c8-97b6-7c1b4a265601.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 100
+    },
+    {
+     "id": "eb5a87c5-cb47-4887-9fba-071795c161a0",
+     "nome": "Combo de 80 peças Premium",
+     "desc": "",
+     "preco": 245.9,
+     "foto": "/fotos/eb5a87c5-cb47-4887-9fba-071795c161a0.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 80
+    },
+    {
+     "id": "ab50fcfc-3aa8-48de-b31f-de39ab5dfa77",
+     "nome": "Combo de 30 peças Premium",
+     "desc": "",
+     "preco": 102.9,
+     "foto": "/fotos/ab50fcfc-3aa8-48de-b31f-de39ab5dfa77.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 30
+    },
+    {
+     "id": "41d6e28f-7ced-4378-8626-6829bf2d2c13",
+     "nome": "Combo de 40 peças Premium",
+     "desc": "",
+     "preco": 135.9,
+     "foto": "/fotos/41d6e28f-7ced-4378-8626-6829bf2d2c13.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 40
+    },
+    {
+     "id": "5c4c0ddc-2fa5-4fb1-870d-8dd6a6772fa3",
+     "nome": "Combo de 50 peças Premium",
+     "desc": "",
+     "preco": 165.9,
+     "foto": "/fotos/5c4c0ddc-2fa5-4fb1-870d-8dd6a6772fa3.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 50
+    },
+    {
+     "id": "21bce7b9-6596-4f91-afa8-c5e395550917",
+     "nome": "Combo de 60 peças Premium",
+     "desc": "",
+     "preco": 189.9,
+     "foto": "/fotos/21bce7b9-6596-4f91-afa8-c5e395550917.webp",
+     "cat": "Combos Linha Premium",
+     "pecas": 60
+    },
+    {
+     "id": "5b5e5ab6-0ce3-418e-b9e7-bb6473210b30",
+     "nome": "Combo 2 Temakis Filadélfia + 2 Guaravitas",
+     "desc": "",
+     "preco": 48.9,
+     "foto": "/fotos/5b5e5ab6-0ce3-418e-b9e7-bb6473210b30.webp",
+     "cat": "Pocket Combo",
+     "pecas": null
+    },
+    {
+     "id": "3506bbb9-ebc1-439f-b820-8abd8a04c3db",
+     "nome": "Combo Hot Filadélfia + Guaravita",
+     "desc": "",
+     "preco": 21.9,
+     "foto": "/fotos/3506bbb9-ebc1-439f-b820-8abd8a04c3db.webp",
+     "cat": "Pocket Combo",
+     "pecas": null
+    },
+    {
+     "id": "47e645cb-b786-4326-986e-ad65d8b6bec9",
+     "nome": "Copomaki Tradicional + Guaravita",
+     "desc": "",
+     "preco": 27.9,
+     "foto": null,
+     "cat": "Pocket Combo",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "nome": "Novidades",
+   "itens": [
+    {
+     "id": "25321266-36d0-4c5c-9916-90a16d6af48b",
+     "nome": "Banana Crock (com Nutella e Morango e pra Finalizar Farofa de Amendoim)",
+     "desc": "",
+     "preco": 25.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "4dc04ecf-7952-49f3-ba50-3ee76f85cb25",
+     "nome": "Batata Frita Porção",
+     "desc": "",
+     "preco": 25.9,
+     "foto": "/fotos/4dc04ecf-7952-49f3-ba50-3ee76f85cb25.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "ba9c5f6e-63f3-476a-b472-4d5111a82dea",
+     "nome": "Bolinho de Carne Seca (5 unidades)",
+     "desc": "",
+     "preco": 29.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 5
+    },
+    {
+     "id": "b74e4d1a-c648-4e6e-b55a-348d068d05d6",
+     "nome": "Bolinho de Feijoada (5 unidades)",
+     "desc": "",
+     "preco": 19.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 5
+    },
+    {
+     "id": "1e8a5f69-fdb6-47cf-9db9-90705e5f4c0c",
+     "nome": "Combo Amor Caliente 40 peças",
+     "desc": "",
+     "preco": 145.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 40
+    },
+    {
+     "id": "f8d9285d-4897-4a58-9b01-17b7cc851f65",
+     "nome": "Combo Hossomaki 25 peças",
+     "desc": "5 hossomaki filadélfia 5 hossomaki ebi 5 hossomaki cebola crispy 5 hossomaki couve crispy 5 hossomaki swtch chilli",
+     "preco": 63.9,
+     "foto": "/fotos/f8d9285d-4897-4a58-9b01-17b7cc851f65.webp",
+     "cat": "Novidades",
+     "pecas": 25
+    },
+    {
+     "id": "1e09802b-f849-48b6-8f13-44e61d57aa01",
+     "nome": "Combo Sempre Nois 2 50 peças",
+     "desc": "",
+     "preco": 169.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 50
+    },
+    {
+     "id": "fcceb8a3-9b8d-474a-a6ec-d13c9e1f9261",
+     "nome": "Combo Uramaki Especial 25 peças",
+     "desc": "5 filadélfia 5 ebi 5 cebola crispy 5 couve crispy 5 swtch chilli",
+     "preco": 63.9,
+     "foto": "/fotos/fcceb8a3-9b8d-474a-a6ec-d13c9e1f9261.webp",
+     "cat": "Novidades",
+     "pecas": 25
+    },
+    {
+     "id": "0d32b59d-b29a-43de-aa65-3d389e29c8f0",
+     "nome": "Harumaki de Banana Nevada",
+     "desc": "",
+     "preco": 17.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "f8a53c89-2908-4bfb-99bc-04cfb04b80dc",
+     "nome": "Harumaki de Frango com Catupiry (2 Pçs)",
+     "desc": "",
+     "preco": 15.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 2
+    },
+    {
+     "id": "a39a52e4-df36-4271-874a-b1fbf0039da2",
+     "nome": "Harumaki de Ovomaltine com Morango (2 Pçs)",
+     "desc": "",
+     "preco": 18.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 2
+    },
+    {
+     "id": "7bfb130f-ac44-4dbe-8255-1a6b0636f884",
+     "nome": "Harumaki Ebi (camarão) com Alho Poró",
+     "desc": "",
+     "preco": 17.5,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "79ab52db-0f92-4197-89ee-75cfa74ba45c",
+     "nome": "Harumaki Galak com Negresco",
+     "desc": "",
+     "preco": 14.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "96960fb1-a105-4db4-aca6-2c2c4174dc2c",
+     "nome": "Hossomaki Especial Tarta Salmão",
+     "desc": "",
+     "preco": 33.9,
+     "foto": "/fotos/96960fb1-a105-4db4-aca6-2c2c4174dc2c.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "7f3725d2-2ac3-4121-876e-59782eedc311",
+     "nome": "Hot Banana Nevada 5 peças",
+     "desc": "Banana emapanada c/ doce de leite por cima e chocolate branco derretido",
+     "preco": 24.9,
+     "foto": "/fotos/7f3725d2-2ac3-4121-876e-59782eedc311.webp",
+     "cat": "Novidades",
+     "pecas": 5
+    },
+    {
+     "id": "f72339b8-ba71-4d33-81d6-530f5c7b378b",
+     "nome": "Hot Filadélfia Tarta Salmão",
+     "desc": "",
+     "preco": 33.9,
+     "foto": "/fotos/f72339b8-ba71-4d33-81d6-530f5c7b378b.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "a32787e8-51a2-4b5a-adb8-364da899e2e2",
+     "nome": "Hot Nutella com Cereja 10 peças",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/a32787e8-51a2-4b5a-adb8-364da899e2e2.webp",
+     "cat": "Novidades",
+     "pecas": 10
+    },
+    {
+     "id": "d51fef33-b419-4d5c-9b3a-d0fcd514fe38",
+     "nome": "Joe com Alho Poró",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/d51fef33-b419-4d5c-9b3a-d0fcd514fe38.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "ba9fd9a3-8dd0-4d32-ab8d-21a3eb01cbba",
+     "nome": "Joe com Cebola Roxa",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/ba9fd9a3-8dd0-4d32-ab8d-21a3eb01cbba.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "d3d51aaa-a86c-4252-8212-b163f1bd2dcd",
+     "nome": "Joe com Cereja",
+     "desc": "",
+     "preco": 42.9,
+     "foto": "/fotos/d3d51aaa-a86c-4252-8212-b163f1bd2dcd.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "de5cfd52-44aa-495b-a6d0-f9dc14d1bf6a",
+     "nome": "Joe com Geleia de Morango Artesanal",
+     "desc": "",
+     "preco": 44.9,
+     "foto": "/fotos/de5cfd52-44aa-495b-a6d0-f9dc14d1bf6a.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "2820204b-4bf7-48ea-8705-d51fc96c2d92",
+     "nome": "Joe com Tomate Cereja com Queijo Brie Maçaricado 10 peças",
+     "desc": "",
+     "preco": 42.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": 10
+    },
+    {
+     "id": "29bd4c98-9e4b-4a4e-8331-dd1544604c72",
+     "nome": "Joe Goiabada com Farofa de Amendoim",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/29bd4c98-9e4b-4a4e-8331-dd1544604c72.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "b24a2781-cf99-4e2e-b2de-446576c49cbc",
+     "nome": "Joe Tarta Ebi + alho Poró",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/b24a2781-cf99-4e2e-b2de-446576c49cbc.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "225e41ed-e7e9-4acd-8cf4-52fc7973b215",
+     "nome": "Nacho com Salmão (com Alho Poró e Geleia de Pimenta por Cima)",
+     "desc": "",
+     "preco": 9.9,
+     "foto": null,
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "643d1de2-1dfe-4bd7-8fff-78835907e7d2",
+     "nome": "Niguiri com Ova",
+     "desc": "",
+     "preco": 11.9,
+     "foto": "/fotos/643d1de2-1dfe-4bd7-8fff-78835907e7d2.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "0a8de30e-60f7-46be-b771-94ce78b85b7a",
+     "nome": "Niguiri com Queijo Brie Maçaricado",
+     "desc": "",
+     "preco": 10.9,
+     "foto": "/fotos/0a8de30e-60f7-46be-b771-94ce78b85b7a.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "e0995a26-7837-4fb5-b087-08d8f0720356",
+     "nome": "Niguiri com Raspas de Limão Siciliano",
+     "desc": "",
+     "preco": 8.9,
+     "foto": "/fotos/e0995a26-7837-4fb5-b087-08d8f0720356.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "c1b0a83b-2837-4dc7-850b-c93bd07d0de0",
+     "nome": "Sunomono com Kani",
+     "desc": "É uma salada de pepino adocicada, coberta com cubos de kani e gergelim.",
+     "preco": 10.9,
+     "foto": "/fotos/c1b0a83b-2837-4dc7-850b-c93bd07d0de0.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "864f10e3-6301-4208-9f40-0adf2a2b6a10",
+     "nome": "Sunomono com Salmão",
+     "desc": "É uma salada de pepino adocicada, coberta com cubos de salmão e gergelim.",
+     "preco": 11.9,
+     "foto": "/fotos/864f10e3-6301-4208-9f40-0adf2a2b6a10.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "3d6f88c9-cc78-4845-af90-24d236b19172",
+     "nome": "Temaki Hot Aberto",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/3d6f88c9-cc78-4845-af90-24d236b19172.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "9216ee33-7980-42af-9eb0-a33a3164a7e7",
+     "nome": "Temaki Hot Aberto com Gorgonzola",
+     "desc": "",
+     "preco": 41.9,
+     "foto": "/fotos/9216ee33-7980-42af-9eb0-a33a3164a7e7.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "ba700f6b-071d-4d13-a5d0-8dc3afb08876",
+     "nome": "Uramaki Especial Doritos",
+     "desc": "",
+     "preco": 31.9,
+     "foto": "/fotos/ba700f6b-071d-4d13-a5d0-8dc3afb08876.webp",
+     "cat": "Novidades",
+     "pecas": null
+    },
+    {
+     "id": "332e391d-8ab6-498c-b8db-0c55f728678a",
+     "nome": "Uramaki Filadélfia Tarta Salmão",
+     "desc": "",
+     "preco": 33.9,
+     "foto": "/fotos/332e391d-8ab6-498c-b8db-0c55f728678a.webp",
+     "cat": "Novidades",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "hot",
+   "nome": "Hot rolls",
+   "itens": [
+    {
+     "id": "0753ecde-0f48-49ee-9beb-be830b7f442e",
+     "nome": "Hot Banana com Nutella",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/0753ecde-0f48-49ee-9beb-be830b7f442e.webp",
+     "cat": "Hot Rolls",
+     "pecas": null
+    },
+    {
+     "id": "ff4c2799-33c7-49b7-ae99-0991fb4c8278",
+     "nome": "Hot Dragon 10 peças",
+     "desc": "C/ couve crispy",
+     "preco": 27.9,
+     "foto": "/fotos/ff4c2799-33c7-49b7-ae99-0991fb4c8278.webp",
+     "cat": "Hot Rolls",
+     "pecas": 10
+    },
+    {
+     "id": "02c8535c-6558-44fa-884a-07e8cf2e7fb9",
+     "nome": "Hot Ebi Camarão 10 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, camarão e cream cheese.",
+     "preco": 26.9,
+     "foto": "/fotos/02c8535c-6558-44fa-884a-07e8cf2e7fb9.webp",
+     "cat": "Hot Rolls",
+     "pecas": 10
+    },
+    {
+     "id": "6753d9d3-2920-4b99-bcf4-03a5d568100c",
+     "nome": "Hot Filadélfia 12 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, cream cheese e salmão.",
+     "preco": 26.9,
+     "foto": "/fotos/6753d9d3-2920-4b99-bcf4-03a5d568100c.webp",
+     "cat": "Hot Rolls",
+     "pecas": 12
+    },
+    {
+     "id": "b47d3872-59ba-4d7f-970d-dcfc07f69f39",
+     "nome": "Hot Filadélfia 24 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, cream cheese e salmão.",
+     "preco": 41.9,
+     "foto": "/fotos/b47d3872-59ba-4d7f-970d-dcfc07f69f39.webp",
+     "cat": "Hot Rolls",
+     "pecas": 24
+    },
+    {
+     "id": "4126411a-475e-49d5-8f57-c36ccf1473fc",
+     "nome": "Hot Filadélfia 36 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, cream cheese e salmão.",
+     "preco": 51.9,
+     "foto": "/fotos/4126411a-475e-49d5-8f57-c36ccf1473fc.webp",
+     "cat": "Hot Rolls",
+     "pecas": 36
+    },
+    {
+     "id": "a765eca3-16f4-44b7-992b-6745ec74f45e",
+     "nome": "Hot Filadélfia 48 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, cream cheese e salmão.",
+     "preco": 69.9,
+     "foto": "/fotos/a765eca3-16f4-44b7-992b-6745ec74f45e.webp",
+     "cat": "Hot Rolls",
+     "pecas": 48
+    },
+    {
+     "id": "2b57910d-786a-472f-b628-685ea4bd61ef",
+     "nome": "Hot Filadélfia com Batata Palha",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/2b57910d-786a-472f-b628-685ea4bd61ef.webp",
+     "cat": "Hot Rolls",
+     "pecas": null
+    },
+    {
+     "id": "a54ec40b-0718-4786-8b55-4d0a43b47f25",
+     "nome": "Hot Filadélfia com Geleia de Maracujá",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/a54ec40b-0718-4786-8b55-4d0a43b47f25.webp",
+     "cat": "Hot Rolls",
+     "pecas": null
+    },
+    {
+     "id": "03e40c3c-2d28-4be6-a7a0-ad4429431e95",
+     "nome": "Hot Kani",
+     "desc": "",
+     "preco": 20.9,
+     "foto": "/fotos/03e40c3c-2d28-4be6-a7a0-ad4429431e95.webp",
+     "cat": "Hot Rolls",
+     "pecas": null
+    },
+    {
+     "id": "874fac2a-141e-4f34-9c40-49b997392ccd",
+     "nome": "Hot Morango com Nutella 10 peças",
+     "desc": "Empanado com farinha panko envolvido por alga com recheio de arroz, morango com nutella.",
+     "preco": 28.9,
+     "foto": "/fotos/874fac2a-141e-4f34-9c40-49b997392ccd.webp",
+     "cat": "Hot Rolls",
+     "pecas": 10
+    },
+    {
+     "id": "8cd82942-70bc-4e2c-9497-1f64bb7ed4e8",
+     "nome": "Hot Romeu e Julieta 5 peças",
+     "desc": "",
+     "preco": 12.9,
+     "foto": "/fotos/8cd82942-70bc-4e2c-9497-1f64bb7ed4e8.webp",
+     "cat": "Hot Rolls",
+     "pecas": 5
+    },
+    {
+     "id": "35b8f051-0060-4aae-a0d2-5424da4e60f7",
+     "nome": "Hot Tomate Seco com Minas",
+     "desc": "",
+     "preco": 24.9,
+     "foto": "/fotos/35b8f051-0060-4aae-a0d2-5424da4e60f7.webp",
+     "cat": "Hot Rolls",
+     "pecas": null
+    },
+    {
+     "id": "3f8b8621-c04c-4686-868d-b9592c521e6e",
+     "nome": "Hot Uramaki 10 peças",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/3f8b8621-c04c-4686-868d-b9592c521e6e.webp",
+     "cat": "Hot Rolls",
+     "pecas": 10
+    }
+   ]
+  },
+  {
+   "id": "uramaki",
+   "nome": "Uramaki",
+   "itens": [
+    {
+     "id": "ae9abc82-4d55-46fc-a5d0-69aa26fbe356",
+     "nome": "Uramaki com Couve Crispy",
+     "desc": "",
+     "preco": 27.9,
+     "foto": "/fotos/ae9abc82-4d55-46fc-a5d0-69aa26fbe356.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "4173ff35-5c7c-4fee-98ef-cc5e6303971e",
+     "nome": "Uramaki Chicago",
+     "desc": "Arroz, salmão, cream cheese, tomate seco e alface.",
+     "preco": 26.9,
+     "foto": "/fotos/4173ff35-5c7c-4fee-98ef-cc5e6303971e.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "1d1a3f62-4d17-42d4-8457-dcc0cd9a6cae",
+     "nome": "Uramaki Ebi Camarão Empanado",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/1d1a3f62-4d17-42d4-8457-dcc0cd9a6cae.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "d49920c4-a14e-448f-b79c-694be6d12f34",
+     "nome": "Uramaki Ebi Especial",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/d49920c4-a14e-448f-b79c-694be6d12f34.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "1724c581-e2ed-44d9-9f2d-771fae25fbee",
+     "nome": "Uramaki Especial com Palha Doce 10 peças",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/1724c581-e2ed-44d9-9f2d-771fae25fbee.webp",
+     "cat": "Uramaki",
+     "pecas": 10
+    },
+    {
+     "id": "6c991723-21fe-4ac0-a31d-ad327c454bd6",
+     "nome": "Uramaki Filadélfia com Palha Doce",
+     "desc": "",
+     "preco": 27.9,
+     "foto": "/fotos/6c991723-21fe-4ac0-a31d-ad327c454bd6.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "055b7cdb-c4da-416c-89a4-c79fc7d878f3",
+     "nome": "Uramaki Salmão com Couve Crispy",
+     "desc": "",
+     "preco": 27.9,
+     "foto": "/fotos/055b7cdb-c4da-416c-89a4-c79fc7d878f3.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "d6dc6b2a-f5a3-4935-94d3-4cd31bc677ec",
+     "nome": "Uramaki Salmão Sweet Chilli",
+     "desc": "Arroz, salmão, cream cheese e por cima salmão e geleia de pimenta.",
+     "preco": 28.9,
+     "foto": "/fotos/d6dc6b2a-f5a3-4935-94d3-4cd31bc677ec.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "b445c7c0-5aa2-4c7c-8162-8f322363bb8c",
+     "nome": "Uramaki Filadélfia 12 peças",
+     "desc": "Arroz por fora com alga por dentro com recheio de salmão e cream cheese.",
+     "preco": 26.9,
+     "foto": "/fotos/b445c7c0-5aa2-4c7c-8162-8f322363bb8c.webp",
+     "cat": "Uramaki",
+     "pecas": 12
+    },
+    {
+     "id": "2c14e176-d5d7-43f9-a9ab-d3e1233832e8",
+     "nome": "Uramaki Salmão",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/2c14e176-d5d7-43f9-a9ab-d3e1233832e8.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "dd70e287-9918-4691-80d8-c5d0a15e31d9",
+     "nome": "Uramaki Ebi Camarão",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/dd70e287-9918-4691-80d8-c5d0a15e31d9.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "6185d034-7094-4617-9e3c-053eede249d7",
+     "nome": "Uramaki Patê de Salmão",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/6185d034-7094-4617-9e3c-053eede249d7.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "0b96859f-a7bc-427a-95d6-c0319193225c",
+     "nome": "Uramaki California 10 peças",
+     "desc": "Arroz por fora com alga por dentro com recheio de manga, pepino, kani.",
+     "preco": 24.9,
+     "foto": "/fotos/0b96859f-a7bc-427a-95d6-c0319193225c.webp",
+     "cat": "Uramaki",
+     "pecas": 10
+    },
+    {
+     "id": "39ee539a-a5b3-475e-8066-ef11042a8e12",
+     "nome": "Uramaki Kani",
+     "desc": "Arroz por fora com alga por dentro com recheio de kani e cram cheese.",
+     "preco": 24.9,
+     "foto": "/fotos/39ee539a-a5b3-475e-8066-ef11042a8e12.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "0aa2b249-0ebb-4407-a4d1-7ba97c65b9ad",
+     "nome": "Uramaki Skin",
+     "desc": "",
+     "preco": 24.9,
+     "foto": "/fotos/0aa2b249-0ebb-4407-a4d1-7ba97c65b9ad.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "6d6705fa-3ab3-4ac0-94ca-18e95d6cd326",
+     "nome": "Uramaki Kappa",
+     "desc": "",
+     "preco": 15.9,
+     "foto": "/fotos/6d6705fa-3ab3-4ac0-94ca-18e95d6cd326.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "4c2ad390-beda-4360-a6e7-9071d8ce52a9",
+     "nome": "Uramaki Salmão Grelhado 10 peças",
+     "desc": "Arroz por fora com alga por dentro com recheio de salmão cozido e cream cheese.",
+     "preco": 26.9,
+     "foto": "/fotos/4c2ad390-beda-4360-a6e7-9071d8ce52a9.webp",
+     "cat": "Uramaki",
+     "pecas": 10
+    },
+    {
+     "id": "2c084985-57f8-4db1-bb1d-fb545a96c996",
+     "nome": "Uramaki Romeu e Julieta",
+     "desc": "",
+     "preco": 22.9,
+     "foto": "/fotos/2c084985-57f8-4db1-bb1d-fb545a96c996.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "8316ed56-403e-4268-ba89-b0616ab8a70d",
+     "nome": "Uramaki com Cebola Crispy",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/8316ed56-403e-4268-ba89-b0616ab8a70d.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "035068fa-b90e-41eb-8209-979f8aaab1a5",
+     "nome": "Uramaki Especial Cebola Roxa e Azeite Trufado",
+     "desc": "",
+     "preco": 31.9,
+     "foto": "/fotos/035068fa-b90e-41eb-8209-979f8aaab1a5.webp",
+     "cat": "Uramaki",
+     "pecas": null
+    },
+    {
+     "id": "5ba4e60c-c19f-4f9e-838e-ea4805031322",
+     "nome": "Uramaki California Especial",
+     "desc": "",
+     "preco": 31.9,
+     "foto": null,
+     "cat": "Uramaki",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "hossomaki",
+   "nome": "Hossomaki",
+   "itens": [
+    {
+     "id": "8a6fa28e-02bd-4b25-85b4-1e73d8e45dec",
+     "nome": "Hossomaki Chicago",
+     "desc": "Arroz, salmão, cream cheese, tomate seco e alface.",
+     "preco": 26.9,
+     "foto": "/fotos/8a6fa28e-02bd-4b25-85b4-1e73d8e45dec.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "9f0d41f9-b2dd-4845-8027-ac10b64ffe52",
+     "nome": "Hossomaki Ebi Camarão Empanado",
+     "desc": "",
+     "preco": 28.9,
+     "foto": "/fotos/9f0d41f9-b2dd-4845-8027-ac10b64ffe52.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "02218889-1eca-4762-b63a-8ee3db4fa4a4",
+     "nome": "Hossomaki Filadélfia Sweet Chilli",
+     "desc": "Arroz, salmão, cream cheese e por cima salmão e geleia de pimenta.",
+     "preco": 29.9,
+     "foto": "/fotos/02218889-1eca-4762-b63a-8ee3db4fa4a4.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "b970e025-8c2a-4562-a680-098401496f18",
+     "nome": "Hossomaki Haddock",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/b970e025-8c2a-4562-a680-098401496f18.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "e17b0acb-5cd7-4034-a047-bb429d16f979",
+     "nome": "Hossomaki Filadélfia 12 peças",
+     "desc": "Enrolado com alga por fora com recheio de arroz, cream cheese e salmão.",
+     "preco": 26.9,
+     "foto": "/fotos/e17b0acb-5cd7-4034-a047-bb429d16f979.webp",
+     "cat": "Hossomaki",
+     "pecas": 12
+    },
+    {
+     "id": "d96bedac-5f6f-499e-bd4b-8b4e11634993",
+     "nome": "Hossomaki Salmão 10 peças",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/d96bedac-5f6f-499e-bd4b-8b4e11634993.webp",
+     "cat": "Hossomaki",
+     "pecas": 10
+    },
+    {
+     "id": "e69bc4f8-e394-4017-9809-d41e7de4646a",
+     "nome": "Hossomaki Ebi 10 peças",
+     "desc": "Enrolado com alga por fora com recheio de arroz, cream cheese e camarão.",
+     "preco": 26.9,
+     "foto": "/fotos/e69bc4f8-e394-4017-9809-d41e7de4646a.webp",
+     "cat": "Hossomaki",
+     "pecas": 10
+    },
+    {
+     "id": "056e49e8-a627-4230-a0a6-5c3a311c9930",
+     "nome": "Hossomaki Patê de Salmão",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/056e49e8-a627-4230-a0a6-5c3a311c9930.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "94f5d26f-3aa1-42b7-8166-5226468b924f",
+     "nome": "Hossomaki California 10 peças",
+     "desc": "Enrolado com alga por fora com recheio de arroz, manga, pepino e kani.",
+     "preco": 24.9,
+     "foto": "/fotos/94f5d26f-3aa1-42b7-8166-5226468b924f.webp",
+     "cat": "Hossomaki",
+     "pecas": 10
+    },
+    {
+     "id": "7c69972b-1aba-4635-abe2-9455025f2fe9",
+     "nome": "Hossomaki Kani",
+     "desc": "Enrolado com alga por fora com recheio de arroz, cream cheese e kani.",
+     "preco": 24.9,
+     "foto": "/fotos/7c69972b-1aba-4635-abe2-9455025f2fe9.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "3a89900a-9ba1-4ee8-a245-0b1a8b868f93",
+     "nome": "Hossomaki Skin 12 peças",
+     "desc": "",
+     "preco": 24.9,
+     "foto": "/fotos/3a89900a-9ba1-4ee8-a245-0b1a8b868f93.webp",
+     "cat": "Hossomaki",
+     "pecas": 12
+    },
+    {
+     "id": "6f11c30c-e932-4e32-856d-a6f6549fc48c",
+     "nome": "Hossomaki Kappamaki Pepino",
+     "desc": "",
+     "preco": 15.9,
+     "foto": "/fotos/6f11c30c-e932-4e32-856d-a6f6549fc48c.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "64737527-57fe-420c-b141-352700d35164",
+     "nome": "Hossomaki Salmão Cozido",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/64737527-57fe-420c-b141-352700d35164.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "8f2e861c-7992-4dc3-a659-bc675c3c6757",
+     "nome": "Hossomaki Goiabada com Cream Cheese",
+     "desc": "Enrolado com alga por fora com recheio de arroz, cream cheese e goiabada.",
+     "preco": 24.9,
+     "foto": "/fotos/8f2e861c-7992-4dc3-a659-bc675c3c6757.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    },
+    {
+     "id": "8c6393f9-2907-4b57-9f53-ec4640f0f21c",
+     "nome": "Hossomaki com Cebola Crispy",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/8c6393f9-2907-4b57-9f53-ec4640f0f21c.webp",
+     "cat": "Hossomaki",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "joe",
+   "nome": "Joe e jow jow",
+   "itens": [
+    {
+     "id": "3311b589-da6d-4a2c-8990-7a594b141884",
+     "nome": "Joe com Kani",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/3311b589-da6d-4a2c-8990-7a594b141884.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "47ebec9f-bf20-4b61-aaca-82b6b1aa1f93",
+     "nome": "Joe com Ova",
+     "desc": "",
+     "preco": 49.9,
+     "foto": "/fotos/47ebec9f-bf20-4b61-aaca-82b6b1aa1f93.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "d16aaf93-47bb-43f1-9f83-d8c6dd231b42",
+     "nome": "Joe com Teriyaki e Cebolinha",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/d16aaf93-47bb-43f1-9f83-d8c6dd231b42.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "a9347a36-6d0d-41cd-b699-91810e630d87",
+     "nome": "Joe com Bol de Camarão Empanado",
+     "desc": "Arroz envolto por lamina de salmão e coberto por cream cheese e camarão empanado.",
+     "preco": 45.9,
+     "foto": "/fotos/a9347a36-6d0d-41cd-b699-91810e630d87.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "66223b3f-52d5-4ca7-9a03-f8f6d9a5c64d",
+     "nome": "Joe Dragon 10 peças",
+     "desc": "C/ couve crispy",
+     "preco": 39.9,
+     "foto": "/fotos/66223b3f-52d5-4ca7-9a03-f8f6d9a5c64d.webp",
+     "cat": "Joe",
+     "pecas": 10
+    },
+    {
+     "id": "75e63e13-ab85-4521-98b3-4477bbcf502e",
+     "nome": "Joe Salmão com Gorgonzola Maçaricado",
+     "desc": "",
+     "preco": 41.9,
+     "foto": "/fotos/75e63e13-ab85-4521-98b3-4477bbcf502e.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "3a9485b6-fa89-4917-bb51-f108771b5f7c",
+     "nome": "Joe Trufado",
+     "desc": "",
+     "preco": 41.9,
+     "foto": "/fotos/3a9485b6-fa89-4917-bb51-f108771b5f7c.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "a53d8270-e785-4dea-a45e-90beb74b38a3",
+     "nome": "Joe Salmão 10 peças",
+     "desc": "Trouxinha de salmão com arroz e cream cheese por cima.",
+     "preco": 37.9,
+     "foto": "/fotos/a53d8270-e785-4dea-a45e-90beb74b38a3.webp",
+     "cat": "Joe",
+     "pecas": 10
+    },
+    {
+     "id": "3be6fca6-d094-494a-9fa9-c7cca376a9f4",
+     "nome": "Joe Cebola Crispy",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/3be6fca6-d094-494a-9fa9-c7cca376a9f4.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "9d422470-932e-45ba-acd8-793fbd554cca",
+     "nome": "Joe com Camarão Empanado",
+     "desc": "",
+     "preco": 48.9,
+     "foto": "/fotos/9d422470-932e-45ba-acd8-793fbd554cca.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "d8573818-1069-4365-a34b-48e747477740",
+     "nome": "Joe com Doritos",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/d8573818-1069-4365-a34b-48e747477740.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "b0f94ab9-86ae-400b-9634-d8c31fa9e342",
+     "nome": "Joe com Geleia de Amora",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/b0f94ab9-86ae-400b-9634-d8c31fa9e342.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "98ebec3a-0613-48a4-ad99-05431d19dcdd",
+     "nome": "Joe com Geleia de Franboesa",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/98ebec3a-0613-48a4-ad99-05431d19dcdd.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "ea854407-41c6-4d43-928d-301b2580c9c6",
+     "nome": "Joe com Geleia de Morango",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/ea854407-41c6-4d43-928d-301b2580c9c6.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "c896b848-6f82-4731-aeab-a31ad4e13c42",
+     "nome": "Joe com Tomate Seco",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/c896b848-6f82-4731-aeab-a31ad4e13c42.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "609711c7-ff81-4bc4-ac7b-30c79750ac6c",
+     "nome": "Joe Salmão Maçaricado",
+     "desc": "",
+     "preco": 38.9,
+     "foto": "/fotos/609711c7-ff81-4bc4-ac7b-30c79750ac6c.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "a48aaff9-580a-4774-990c-1f8271d44b8b",
+     "nome": "Porção de Joe com Geleia de Pimenta",
+     "desc": "Trouxinha de salmão com arroz e cream cheese por cima e geleia de pimenta.",
+     "preco": 38.9,
+     "foto": "/fotos/a48aaff9-580a-4774-990c-1f8271d44b8b.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "cdaae7e3-149c-4cd1-b7fb-410fa0625299",
+     "nome": "Porção Joe Maracujá 10 peças",
+     "desc": "Trouxinha de salmão com arroz e cream cheese por cima com geleia de maracujá.",
+     "preco": 38.9,
+     "foto": "/fotos/cdaae7e3-149c-4cd1-b7fb-410fa0625299.webp",
+     "cat": "Joe",
+     "pecas": 10
+    },
+    {
+     "id": "58f0db6c-7084-4375-b18f-8fd4342b137e",
+     "nome": "Porção Joe Pimenta Biquinho 10 peças",
+     "desc": "Trouxinha de salmão com arroz e cream cheese por cima com pimenta biquinho.",
+     "preco": 38.9,
+     "foto": "/fotos/58f0db6c-7084-4375-b18f-8fd4342b137e.webp",
+     "cat": "Joe",
+     "pecas": 10
+    },
+    {
+     "id": "5ac8d169-cd7e-42f2-8c5e-955af21a21a1",
+     "nome": "Porção Joe Romeu e Julieta",
+     "desc": "",
+     "preco": 25.9,
+     "foto": "/fotos/5ac8d169-cd7e-42f2-8c5e-955af21a21a1.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "faf77569-609f-456a-9f42-3ec16f351032",
+     "nome": "Porção Joe Salmão Ebi",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/faf77569-609f-456a-9f42-3ec16f351032.webp",
+     "cat": "Joe",
+     "pecas": null
+    },
+    {
+     "id": "b5e5e064-80dc-4370-929a-96e86131d297",
+     "nome": "Jow Jow 10 peças",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/b5e5e064-80dc-4370-929a-96e86131d297.webp",
+     "cat": "Jowjow",
+     "pecas": 10
+    },
+    {
+     "id": "261872bd-fd77-465f-92ef-6acb605a43cc",
+     "nome": "Jow Jow Salmão Ebi",
+     "desc": "",
+     "preco": 39.9,
+     "foto": "/fotos/261872bd-fd77-465f-92ef-6acb605a43cc.webp",
+     "cat": "Jowjow",
+     "pecas": null
+    },
+    {
+     "id": "64f9a2c7-8901-426a-b2ae-e9e78c9ae97f",
+     "nome": "Jowjow Unidade",
+     "desc": "",
+     "preco": 4.9,
+     "foto": "/fotos/64f9a2c7-8901-426a-b2ae-e9e78c9ae97f.webp",
+     "cat": "Jowjow",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "niguiri",
+   "nome": "Niguiri e sashimi",
+   "itens": [
+    {
+     "id": "a83eb2a0-add1-4111-8555-01b404f88230",
+     "nome": "Niguiri com Geleias",
+     "desc": "",
+     "preco": 7.9,
+     "foto": "/fotos/a83eb2a0-add1-4111-8555-01b404f88230.webp",
+     "cat": "Niguiri",
+     "pecas": null
+    },
+    {
+     "id": "c0d0c4bf-41d0-4db3-9dda-d52c8efc25ad",
+     "nome": "Niguiri Dragon 2 peças",
+     "desc": "C/ couve crispy",
+     "preco": 7.9,
+     "foto": "/fotos/c0d0c4bf-41d0-4db3-9dda-d52c8efc25ad.webp",
+     "cat": "Niguiri",
+     "pecas": 2
+    },
+    {
+     "id": "f8a4107d-60bd-410c-8749-c9c9e0d93b70",
+     "nome": "Niguiri Ebi",
+     "desc": "",
+     "preco": 7.9,
+     "foto": "/fotos/f8a4107d-60bd-410c-8749-c9c9e0d93b70.webp",
+     "cat": "Niguiri",
+     "pecas": null
+    },
+    {
+     "id": "718150d9-76e7-4969-9d70-97b587b8eb26",
+     "nome": "Niguiri Kani 2 peças",
+     "desc": "Bolinho de arroz com uma fatia de kani por cima.",
+     "preco": 6.9,
+     "foto": "/fotos/718150d9-76e7-4969-9d70-97b587b8eb26.webp",
+     "cat": "Niguiri",
+     "pecas": 2
+    },
+    {
+     "id": "01957579-6c9e-487c-82ac-b5b1c3f7df3c",
+     "nome": "Niguiri Salmão 2 peças",
+     "desc": "Bolinho de arroz com uma fatia de salmão pode cima.",
+     "preco": 7.9,
+     "foto": "/fotos/01957579-6c9e-487c-82ac-b5b1c3f7df3c.webp",
+     "cat": "Niguiri",
+     "pecas": 2
+    },
+    {
+     "id": "02f418d1-d142-424b-ad06-58487f165292",
+     "nome": "Niguiri Salmão com Gorgonzola Maçaricado 2 peças",
+     "desc": "",
+     "preco": 8.9,
+     "foto": "/fotos/02f418d1-d142-424b-ad06-58487f165292.webp",
+     "cat": "Niguiri",
+     "pecas": 2
+    },
+    {
+     "id": "463e14a0-22f8-4bd8-9da8-e02146bbd69c",
+     "nome": "Niguiri Salmão Maçaricado 2 peças",
+     "desc": "",
+     "preco": 7.9,
+     "foto": "/fotos/463e14a0-22f8-4bd8-9da8-e02146bbd69c.webp",
+     "cat": "Niguiri",
+     "pecas": 2
+    },
+    {
+     "id": "3c5d0f1d-d9ca-4ed4-a9f5-2bdafcd13274",
+     "nome": "Sashimi Haddock 10 peças",
+     "desc": "Lâminas de peixe defumado.",
+     "preco": 45.9,
+     "foto": "/fotos/3c5d0f1d-d9ca-4ed4-a9f5-2bdafcd13274.webp",
+     "cat": "Sashimi",
+     "pecas": 10
+    },
+    {
+     "id": "a2b3eec5-2abc-4c9d-a32f-77eb98b3c2da",
+     "nome": "Sashimi Maçaricado com Crosta de Gergelim",
+     "desc": "",
+     "preco": 45.9,
+     "foto": "/fotos/a2b3eec5-2abc-4c9d-a32f-77eb98b3c2da.webp",
+     "cat": "Sashimi",
+     "pecas": null
+    },
+    {
+     "id": "2ceef5a2-e31e-4b59-a152-42f7e988ba47",
+     "nome": "Sashimi Salmão 10 peças",
+     "desc": "Fatias do lombo salmão.",
+     "preco": 43.9,
+     "foto": "/fotos/2ceef5a2-e31e-4b59-a152-42f7e988ba47.webp",
+     "cat": "Sashimi",
+     "pecas": 10
+    },
+    {
+     "id": "d27cb044-7e79-4b1f-a409-e87caed58568",
+     "nome": "Sashimi Salmão Maçaricado",
+     "desc": "",
+     "preco": 43.9,
+     "foto": "/fotos/d27cb044-7e79-4b1f-a409-e87caed58568.webp",
+     "cat": "Sashimi",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "temaki",
+   "nome": "Temaki e copomaki",
+   "itens": [
+    {
+     "id": "7fd1c731-11ed-4401-bf0f-c700c14231c8",
+     "nome": "Temaki com Camarão Empanado",
+     "desc": "",
+     "preco": 31.9,
+     "foto": "/fotos/7fd1c731-11ed-4401-bf0f-c700c14231c8.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "1b99b92b-cb50-4fd3-804d-f322836a1c60",
+     "nome": "Temaki Ebi",
+     "desc": "",
+     "preco": 35.9,
+     "foto": "/fotos/1b99b92b-cb50-4fd3-804d-f322836a1c60.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "fd2c1020-4100-474a-a1b4-6418e4cbc526",
+     "nome": "Temaki Hot de Camarão",
+     "desc": "",
+     "preco": 35.9,
+     "foto": "/fotos/fd2c1020-4100-474a-a1b4-6418e4cbc526.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "53969a87-e176-4ba6-851d-7937ab85eb7f",
+     "nome": "Temaki Hot Salmão + Camarão",
+     "desc": "",
+     "preco": 35.9,
+     "foto": "/fotos/53969a87-e176-4ba6-851d-7937ab85eb7f.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "f8809fdd-cdcf-48a4-82c4-7d174c8f3ad9",
+     "nome": "Temaki Salmão",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/f8809fdd-cdcf-48a4-82c4-7d174c8f3ad9.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "661799b4-acc1-4c33-91a9-aaec833c656b",
+     "nome": "Temaki Sweet Chilli",
+     "desc": "",
+     "preco": 35.9,
+     "foto": "/fotos/661799b4-acc1-4c33-91a9-aaec833c656b.webp",
+     "cat": "Temaki",
+     "pecas": null
+    },
+    {
+     "id": "1ef79c04-5e14-4d92-bf8b-68482292de89",
+     "nome": "Temaki Filadélfia",
+     "desc": "Cone em alga recheado com arroz, cubos de salmão, cream cheese e cebolinha.",
+     "preco": 35.9,
+     "foto": "/fotos/1ef79c04-5e14-4d92-bf8b-68482292de89.webp",
+     "cat": "Temakis",
+     "pecas": null
+    },
+    {
+     "id": "b4942add-ddec-4e71-9a54-3dd3dbc36e21",
+     "nome": "Temaki Hot",
+     "desc": "",
+     "preco": 35.9,
+     "foto": "/fotos/b4942add-ddec-4e71-9a54-3dd3dbc36e21.webp",
+     "cat": "Temakis",
+     "pecas": null
+    },
+    {
+     "id": "33a4fd37-da24-4691-9e54-07a6573406e6",
+     "nome": "Temaki Salmão Cozido Especial",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/33a4fd37-da24-4691-9e54-07a6573406e6.webp",
+     "cat": "Temakis",
+     "pecas": null
+    },
+    {
+     "id": "c060df9a-9b5d-46e2-bd97-2608f52fbd94",
+     "nome": "Copomaki Tradicional 300 ml",
+     "desc": "Pequenos cubos de salmão com cream cheese, arroz, cebolinha e gergelim.",
+     "preco": 36.9,
+     "foto": "/fotos/c060df9a-9b5d-46e2-bd97-2608f52fbd94.webp",
+     "cat": "Copomaki",
+     "pecas": null
+    },
+    {
+     "id": "207a8eb4-9ec1-4d4a-aad9-3b63f7d155e0",
+     "nome": "Copomaki Especial 300 ml",
+     "desc": "Pequenos cubos de salmão com cream cheese e cebolinha.",
+     "preco": 41.9,
+     "foto": "/fotos/207a8eb4-9ec1-4d4a-aad9-3b63f7d155e0.webp",
+     "cat": "Copomaki",
+     "pecas": null
+    },
+    {
+     "id": "9f61675b-e62f-45f6-87a4-612eac81cd78",
+     "nome": "Copomaki Fit 300 ml",
+     "desc": "Pequenos cubos de salmão com cebolinha e gergelim.",
+     "preco": 45.9,
+     "foto": "/fotos/9f61675b-e62f-45f6-87a4-612eac81cd78.webp",
+     "cat": "Copomaki",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "harumaki",
+   "nome": "Harumaki e haruhot",
+   "itens": [
+    {
+     "id": "ba03c01d-ddb9-4cae-bd9e-e3e193492075",
+     "nome": "Harumaki Salmão 2 unidades",
+     "desc": "Massa de rolinho primavera com recheio salmão com cream cheese.",
+     "preco": 16.9,
+     "foto": "/fotos/ba03c01d-ddb9-4cae-bd9e-e3e193492075.webp",
+     "cat": "Harumaki",
+     "pecas": 2
+    },
+    {
+     "id": "1e0f2c69-8718-4c89-abee-a9309b5d9d7d",
+     "nome": "Harumaki Salmão com Gorgonzola",
+     "desc": "",
+     "preco": 17.9,
+     "foto": "/fotos/1e0f2c69-8718-4c89-abee-a9309b5d9d7d.webp",
+     "cat": "Harumaki",
+     "pecas": null
+    },
+    {
+     "id": "d597e2a5-7345-4509-9f4d-0189b05de3be",
+     "nome": "Harumaki Ebi 2 unidades",
+     "desc": "Massa de rolinho primavera com recheio camarão.",
+     "preco": 16.9,
+     "foto": "/fotos/d597e2a5-7345-4509-9f4d-0189b05de3be.webp",
+     "cat": "Harumaki",
+     "pecas": 2
+    },
+    {
+     "id": "d472e560-ba63-430d-a47f-c267f3d83c5a",
+     "nome": "Harumaki Tomate Seco com Minas",
+     "desc": "",
+     "preco": 16.9,
+     "foto": "/fotos/d472e560-ba63-430d-a47f-c267f3d83c5a.webp",
+     "cat": "Harumaki",
+     "pecas": null
+    },
+    {
+     "id": "a3497108-2bd2-4d6d-9884-82050cda614e",
+     "nome": "Harumaki Nutella 2 unidades",
+     "desc": "Massa de rolinho primavera com recheio de nutella.",
+     "preco": 16.9,
+     "foto": "/fotos/a3497108-2bd2-4d6d-9884-82050cda614e.webp",
+     "cat": "Harumaki",
+     "pecas": 2
+    },
+    {
+     "id": "0a02cf7a-365c-4381-b57d-78be1de2ce99",
+     "nome": "Harumaki Doce de Leite 2 unidades",
+     "desc": "Massa de rolinho primavera com recheio doce de leite.",
+     "preco": 13.9,
+     "foto": "/fotos/0a02cf7a-365c-4381-b57d-78be1de2ce99.webp",
+     "cat": "Harumaki",
+     "pecas": 2
+    },
+    {
+     "id": "d15b59bd-427c-4d61-af5a-c427021f7f40",
+     "nome": "Harumaki Romeu e Julieta 2 unidades",
+     "desc": "Massa de rolinho primavera com recheio de goiabada com cream cheese.",
+     "preco": 13.9,
+     "foto": "/fotos/d15b59bd-427c-4d61-af5a-c427021f7f40.webp",
+     "cat": "Harumaki",
+     "pecas": 2
+    },
+    {
+     "id": "7a19d50c-f84d-4c90-addf-e57a11ac9946",
+     "nome": "Harumaki de Churros",
+     "desc": "Massa de rolinho primavera com recheio de doce de leite e com açúcar e canela por cima.",
+     "preco": 13.9,
+     "foto": "/fotos/7a19d50c-f84d-4c90-addf-e57a11ac9946.webp",
+     "cat": "Harumaki",
+     "pecas": null
+    },
+    {
+     "id": "46fa8faa-d0a7-4a7f-a505-15026eed085b",
+     "nome": "Haruhot de Churros",
+     "desc": "Massa de harumaki, arroz, doce de leite, açúcar e canela.",
+     "preco": 19.9,
+     "foto": "/fotos/46fa8faa-d0a7-4a7f-a505-15026eed085b.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "be00aa06-4b8e-48ff-a049-b9873654373a",
+     "nome": "Haruhot sem Arroz",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/be00aa06-4b8e-48ff-a049-b9873654373a.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "803d9263-37ba-4f35-9c2d-b4719f350ba8",
+     "nome": "Temaki Haruhot",
+     "desc": "",
+     "preco": 37.9,
+     "foto": "/fotos/803d9263-37ba-4f35-9c2d-b4719f350ba8.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "c836b5ed-3daa-458f-94e0-a12df30b4220",
+     "nome": "Haruhot Tomate Seco",
+     "desc": "",
+     "preco": 23.9,
+     "foto": "/fotos/c836b5ed-3daa-458f-94e0-a12df30b4220.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "2c217d96-c472-479c-8193-2ab3ed702c3f",
+     "nome": "Haruhot Roll",
+     "desc": "Massa de rolinho primavera com recheio salmão com cream cheese e arroz. porção servida em peças de 10 pçs",
+     "preco": 26.9,
+     "foto": "/fotos/2c217d96-c472-479c-8193-2ab3ed702c3f.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "436d097f-2a36-4935-9fd1-076190ebea3b",
+     "nome": "Haruhot Ebi",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/436d097f-2a36-4935-9fd1-076190ebea3b.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    },
+    {
+     "id": "7e70125d-00c2-49e4-a28f-6d925919e22b",
+     "nome": "Haruhot Romeu e Julieta",
+     "desc": "",
+     "preco": 24.9,
+     "foto": "/fotos/7e70125d-00c2-49e4-a28f-6d925919e22b.webp",
+     "cat": "Haruhot",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "porcoes",
+   "nome": "Porções e burger",
+   "itens": [
+    {
+     "id": "3431321a-49ee-4316-8a72-c15f2cfb9182",
+     "nome": "Bolinho de Bacalhau",
+     "desc": "",
+     "preco": 35.0,
+     "foto": "/fotos/3431321a-49ee-4316-8a72-c15f2cfb9182.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "f1a4f9eb-2cca-4f4f-8446-28497489e643",
+     "nome": "Camarão Empanado",
+     "desc": "",
+     "preco": 29.9,
+     "foto": "/fotos/f1a4f9eb-2cca-4f4f-8446-28497489e643.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "b91d3288-17b9-4d71-8c03-89321766a675",
+     "nome": "Carpaccio de Salmão 10 peças",
+     "desc": "Lâminas de salmão finamente cortadas com um toque cítrico e geleia de pimenta de acompanhamento.",
+     "preco": 35.9,
+     "foto": null,
+     "cat": "Porções",
+     "pecas": 10
+    },
+    {
+     "id": "d7ed0179-436f-4cf5-93cf-cd65465171f1",
+     "nome": "Ceviche Camarão 100g",
+     "desc": "Peixe, laranja, limão, cebola roxa, tomate cereja e pimenta biquinho.",
+     "preco": 27.9,
+     "foto": "/fotos/d7ed0179-436f-4cf5-93cf-cd65465171f1.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "5c364b32-1154-43a4-8c27-1360a4d774a3",
+     "nome": "Ceviche de 100 G",
+     "desc": "Peixe, laranja, limão, cebola roxa, tomate cereja e pimenta biquinho.",
+     "preco": 27.9,
+     "foto": "/fotos/5c364b32-1154-43a4-8c27-1360a4d774a3.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "22f60c50-78cf-4e1b-b9ec-3f6b8629286d",
+     "nome": "Ceviche Misto 100g",
+     "desc": "Peixe, laranja, limão, cebola roxa, tomate cereja e pimenta biquinho.",
+     "preco": 27.9,
+     "foto": "/fotos/22f60c50-78cf-4e1b-b9ec-3f6b8629286d.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "e12fd45e-a18c-41b7-abab-af8b7a9989bf",
+     "nome": "Poke Tradicional 250gramas",
+     "desc": "Base de arroz ou folhas, cubos de salmão cru, sunomono, picles de cebola roxa, cream cheese, gergelim, cebolinha, crisps de couve e chips de batata doce.",
+     "preco": 39.9,
+     "foto": "/fotos/e12fd45e-a18c-41b7-abab-af8b7a9989bf.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "317a510b-7837-40bc-926c-a95016798427",
+     "nome": "Salgadinho de Camarão Recheado - 5 unidades",
+     "desc": "",
+     "preco": 26.9,
+     "foto": "/fotos/317a510b-7837-40bc-926c-a95016798427.webp",
+     "cat": "Porções",
+     "pecas": 5
+    },
+    {
+     "id": "2aeae7db-0cc8-492a-8eb7-49e6d3093f34",
+     "nome": "Sunomono",
+     "desc": "Conserva de pepino japonês com molho su e gergelim.",
+     "preco": 7.9,
+     "foto": "/fotos/2aeae7db-0cc8-492a-8eb7-49e6d3093f34.webp",
+     "cat": "Porções",
+     "pecas": null
+    },
+    {
+     "id": "1ce068a0-b6f5-43d8-bf3a-3ee1af04d386",
+     "nome": "Tirinhas de Salmão 7 unidades",
+     "desc": "Tiras de salmão empanadas com adicional de cream cheese.",
+     "preco": 35.9,
+     "foto": "/fotos/1ce068a0-b6f5-43d8-bf3a-3ee1af04d386.webp",
+     "cat": "Porções",
+     "pecas": 7
+    },
+    {
+     "id": "84cb2231-d32a-4c45-8fe1-0e28f10c3acb",
+     "nome": "Sushi Ebi Burger",
+     "desc": "",
+     "preco": 25.9,
+     "foto": "/fotos/84cb2231-d32a-4c45-8fe1-0e28f10c3acb.webp",
+     "cat": "Sushi Burger",
+     "pecas": null
+    },
+    {
+     "id": "7ddb3256-21ce-4f8d-8d37-16216af17ad0",
+     "nome": "Sushi X Burger",
+     "desc": "",
+     "preco": 25.9,
+     "foto": "/fotos/7ddb3256-21ce-4f8d-8d37-16216af17ad0.webp",
+     "cat": "Sushi Burger",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "bebidas",
+   "nome": "Bebidas",
+   "itens": [
+    {
+     "id": "8d1ce1b1-01e1-46ee-ae64-a55b887c034b",
+     "nome": "Água Tônica",
+     "desc": "",
+     "preco": 12.0,
+     "foto": "/fotos/8d1ce1b1-01e1-46ee-ae64-a55b887c034b.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "dc59f7a0-d214-4118-af50-29e91e333fb0",
+     "nome": "Amstel Ultra",
+     "desc": "",
+     "preco": 10.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "90982c87-1d7a-4b81-9523-34b917d0ad91",
+     "nome": "Cerveja Budweiser Long Neck",
+     "desc": "",
+     "preco": 9.9,
+     "foto": "/fotos/90982c87-1d7a-4b81-9523-34b917d0ad91.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "466c09e1-2f68-493c-87f0-19038afb69a7",
+     "nome": "Cerveja Heineken Long Neck",
+     "desc": "",
+     "preco": 12.0,
+     "foto": "/fotos/466c09e1-2f68-493c-87f0-19038afb69a7.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "bcbc1516-1a3d-49b7-a9dc-0a25d1232319",
+     "nome": "Coca-cola 1,5l",
+     "desc": "",
+     "preco": 12.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "c5f60327-0b83-490f-a132-8a79c47dcc98",
+     "nome": "Dose Cachaça ZW",
+     "desc": "",
+     "preco": 5.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "fd938bc2-400a-4fc3-84bf-d1c1349708aa",
+     "nome": "Dose Saque",
+     "desc": "",
+     "preco": 7.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "3e80b358-336b-4161-8681-9ea68111eec7",
+     "nome": "Dose Whisky Ballantines",
+     "desc": "",
+     "preco": 10.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "40bc30f9-9abb-4fa0-8e67-ff26dd044f25",
+     "nome": "Garrafa de Vinho Branco Santa Helena",
+     "desc": "",
+     "preco": 65.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "0ff7c768-2082-4cdb-8459-aea967ecad14",
+     "nome": "Garrafa de Vinho Reservado",
+     "desc": "",
+     "preco": 50.0,
+     "foto": "/fotos/0ff7c768-2082-4cdb-8459-aea967ecad14.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "1e436763-1836-4b12-a132-19666e44e12f",
+     "nome": "Gin Dose",
+     "desc": "",
+     "preco": 10.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "4b124f4e-81bb-4335-bd84-e36364c227af",
+     "nome": "H2O",
+     "desc": "",
+     "preco": 8.0,
+     "foto": "/fotos/4b124f4e-81bb-4335-bd84-e36364c227af.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "868d2e0f-ed34-4a9f-871d-de85ab5a95ec",
+     "nome": "H2O Limoneto",
+     "desc": "",
+     "preco": 8.0,
+     "foto": "/fotos/868d2e0f-ed34-4a9f-871d-de85ab5a95ec.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "5c6f8849-bf7f-49ac-be1e-091fef4f42c3",
+     "nome": "Mate",
+     "desc": "",
+     "preco": 7.0,
+     "foto": "/fotos/5c6f8849-bf7f-49ac-be1e-091fef4f42c3.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "0c53324a-b642-42c9-86fa-38f4d31f2ebf",
+     "nome": "Shot de Limão",
+     "desc": "",
+     "preco": 3.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "3abf1d46-02d3-4925-9748-a1e1161b719b",
+     "nome": "Sprite",
+     "desc": "",
+     "preco": 7.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "500f513b-90b2-4736-9d7a-af88a2a74b11",
+     "nome": "Suco Del Valle Sabores Lata",
+     "desc": "",
+     "preco": 8.0,
+     "foto": "/fotos/500f513b-90b2-4736-9d7a-af88a2a74b11.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "db137a57-800b-4772-aaa7-d6c771201bb8",
+     "nome": "Vinho Casillero",
+     "desc": "",
+     "preco": 85.9,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "724383bc-5821-428b-a4f6-1fe64eb91fd6",
+     "nome": "Vinho Taça",
+     "desc": "",
+     "preco": 15.0,
+     "foto": null,
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "a00d0876-d6ee-4aae-90be-38b90fba0a27",
+     "nome": "Coca Cola Lata",
+     "desc": "",
+     "preco": 7.0,
+     "foto": "/fotos/a00d0876-d6ee-4aae-90be-38b90fba0a27.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "36b2f0d4-bff7-4d57-a672-6e6c078c83d2",
+     "nome": "Coca Cola Zero Lata",
+     "desc": "",
+     "preco": 7.0,
+     "foto": "/fotos/36b2f0d4-bff7-4d57-a672-6e6c078c83d2.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    },
+    {
+     "id": "28190c58-097c-47bb-a975-47f2e98b6ce2",
+     "nome": "Guaravita",
+     "desc": "",
+     "preco": 4.0,
+     "foto": "/fotos/28190c58-097c-47bb-a975-47f2e98b6ce2.webp",
+     "cat": "Bebidas",
+     "pecas": null
+    }
+   ]
+  },
+  {
+   "id": "adicionais",
+   "nome": "Adicionais",
+   "itens": [
+    {
+     "id": "df91004e-4345-403a-ae8a-ac62e49da4e3",
+     "nome": "Cream Cheese 30ml",
+     "desc": "O cream cheese é um tipo de queijo cremoso que pode ser utilizado das mais variadas formas",
+     "preco": 4.0,
+     "foto": "/fotos/df91004e-4345-403a-ae8a-ac62e49da4e3.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "d071f484-a9c7-4578-8dde-55e4559b0ecf",
+     "nome": "Geleia de Amora",
+     "desc": "",
+     "preco": 2.5,
+     "foto": "/fotos/d071f484-a9c7-4578-8dde-55e4559b0ecf.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "2b246b8f-2552-4633-b1a2-a988cb1f76ed",
+     "nome": "Geleia de Maracujá",
+     "desc": "",
+     "preco": 2.5,
+     "foto": "/fotos/2b246b8f-2552-4633-b1a2-a988cb1f76ed.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "199dcf51-d40d-465f-ac79-67f00d4a5a85",
+     "nome": "Geleia de Menta",
+     "desc": "",
+     "preco": 2.5,
+     "foto": "/fotos/199dcf51-d40d-465f-ac79-67f00d4a5a85.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "97b69949-f05b-4c4d-8db0-36f1820ce914",
+     "nome": "Geleia de Morango",
+     "desc": "",
+     "preco": 2.5,
+     "foto": "/fotos/97b69949-f05b-4c4d-8db0-36f1820ce914.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "a85447aa-646c-490b-bd31-40b1a8f92e49",
+     "nome": "Gengibre",
+     "desc": "Gengibre fatiado agridoce",
+     "preco": 3.5,
+     "foto": "/fotos/a85447aa-646c-490b-bd31-40b1a8f92e49.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "8a5811bb-ebcc-46b6-b682-dacf9f1b22d9",
+     "nome": "Teriyaki 30ml",
+     "desc": "Molho que parece um caramelo agridoce.",
+     "preco": 4.5,
+     "foto": "/fotos/8a5811bb-ebcc-46b6-b682-dacf9f1b22d9.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "dac14ee6-7207-4f6e-9363-4f8c6bac4498",
+     "nome": "Wasabi Extra",
+     "desc": "Wasabi é um tempero em pasta utilizado na culinária japonesa, feito da planta wasabia japonica, sendo cultivado nos frescos planaltos de amagi, na península de izu, shizuoka, hotaka e nagano. a wasabia japonica pertence à família das brassicaceae e é conhecida também como raiz-forte japonesa ou wasábia.",
+     "preco": 3.0,
+     "foto": "/fotos/dac14ee6-7207-4f6e-9363-4f8c6bac4498.webp",
+     "cat": "Adicional",
+     "pecas": null
+    },
+    {
+     "id": "e0e0268e-0dc2-4475-922e-5849485b56bc",
+     "nome": "Shoyu Extra (2 sachês)",
+     "desc": "Molho de soja mais comum. além do sabor salgado, apresenta um sabor levemente adocicado, amargo, azedo e umami. ele é utilizado tanto para temperar durante a culinária tanto para o tempero final na mesa.",
+     "preco": 2.0,
+     "foto": "/fotos/e0e0268e-0dc2-4475-922e-5849485b56bc.webp",
+     "cat": "Adicional",
+     "pecas": 2
+    },
+    {
+     "id": "0130b05a-a984-4b7c-9775-f4ca2c2e3377",
+     "nome": "Clip de Hashi",
+     "desc": "Excelente utensílio para quem está iniciando no uso do hashi (palitinhos japoneses)",
+     "preco": 2.0,
+     "foto": "/fotos/0130b05a-a984-4b7c-9775-f4ca2c2e3377.webp",
+     "cat": "Adicional",
+     "pecas": null
+    }
+   ]
+  }
+ ],
+ "avulsas": [
+  {
+   "id": "dbd96cdd-e1fa-4faf-b41e-2751144ad894",
+   "nome": "Hossomaki Filadélfia",
+   "preco": 3.0,
+   "minimo": 1,
+   "foto": "/fotos/dbd96cdd-e1fa-4faf-b41e-2751144ad894.webp"
+  },
+  {
+   "id": "14a808c1-5595-4e5a-b296-806e30ac604a",
+   "nome": "Hossomaki Kani",
+   "preco": 15.0,
+   "minimo": 5,
+   "foto": "/fotos/14a808c1-5595-4e5a-b296-806e30ac604a.webp"
+  },
+  {
+   "id": "9c337ab9-65fa-4120-a871-9c93c2f95c6e",
+   "nome": "Hossomaki Kappa Maki (pepino)",
+   "preco": 7.9,
+   "minimo": 5,
+   "foto": "/fotos/9c337ab9-65fa-4120-a871-9c93c2f95c6e.webp"
+  },
+  {
+   "id": "3cbe4405-e7b0-4140-9be6-6cdaa2ac9921",
+   "nome": "Hot Ebi (camarão)",
+   "preco": 15.0,
+   "minimo": 5,
+   "foto": "/fotos/3cbe4405-e7b0-4140-9be6-6cdaa2ac9921.webp"
+  },
+  {
+   "id": "500a4015-b14b-472b-9044-6ea255de602a",
+   "nome": "Hot Filadélfia",
+   "preco": 3.0,
+   "minimo": 1,
+   "foto": "/fotos/500a4015-b14b-472b-9044-6ea255de602a.webp"
+  },
+  {
+   "id": "8fc9ccd3-4b94-4fe4-a59e-4510a49a45ae",
+   "nome": "Joe",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/8fc9ccd3-4b94-4fe4-a59e-4510a49a45ae.webp"
+  },
+  {
+   "id": "04d1679a-840b-4ba2-b42f-9aa52456f132",
+   "nome": "Joe com Tomate Seco",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/04d1679a-840b-4ba2-b42f-9aa52456f132.webp"
+  },
+  {
+   "id": "273f078b-98e8-4dd3-8706-c1f2902a1fe5",
+   "nome": "Joe com Raspas de Limão Siciliano",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/273f078b-98e8-4dd3-8706-c1f2902a1fe5.webp"
+  },
+  {
+   "id": "4fe660cc-d262-4a3d-a6b6-99cc284aecf5",
+   "nome": "Joe de Romeu e Julieta",
+   "preco": 2.5,
+   "minimo": 1,
+   "foto": "/fotos/4fe660cc-d262-4a3d-a6b6-99cc284aecf5.webp"
+  },
+  {
+   "id": "5e8404a1-db77-4fe0-a529-4fb7282b2007",
+   "nome": "Joe Invertido",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/5e8404a1-db77-4fe0-a529-4fb7282b2007.webp"
+  },
+  {
+   "id": "6c924754-6dbf-407a-aac8-6e24e40d57b6",
+   "nome": "Joe Salmão Ebi",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/6c924754-6dbf-407a-aac8-6e24e40d57b6.webp"
+  },
+  {
+   "id": "8c30d91f-510f-4ef1-8cbc-73fe7ded0deb",
+   "nome": "Niguiri Kani",
+   "preco": 3.0,
+   "minimo": 1,
+   "foto": "/fotos/8c30d91f-510f-4ef1-8cbc-73fe7ded0deb.webp"
+  },
+  {
+   "id": "ec61577c-971b-4dcf-9362-ddb4785d1abd",
+   "nome": "Niguiri Salmão",
+   "preco": 4.0,
+   "minimo": 1,
+   "foto": "/fotos/ec61577c-971b-4dcf-9362-ddb4785d1abd.webp"
+  },
+  {
+   "id": "6d35e95a-8797-4ed7-8f6a-4d140996e3b9",
+   "nome": "Sashimi Salmão",
+   "preco": 5.0,
+   "minimo": 1,
+   "foto": "/fotos/6d35e95a-8797-4ed7-8f6a-4d140996e3b9.webp"
+  },
+  {
+   "id": "b4cf8807-efb9-4a18-8a07-3185280afcca",
+   "nome": "Uramaki Filadélfia",
+   "preco": 3.0,
+   "minimo": 1,
+   "foto": "/fotos/b4cf8807-efb9-4a18-8a07-3185280afcca.webp"
+  }
+ ],
+ "rodizio": [
+  {
+   "nome": "Rodízio Meia",
+   "preco": 50.0
+  },
+  {
+   "nome": "Rodízio Inteira",
+   "preco": 89.9
+  },
+  {
+   "nome": "Rodízio Premium",
+   "preco": 139.0
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+---
+// Palavra japonesa gigante: cada letra aparece contornada e depois é pintada (CSS). O script do Layout só libera
+// a animação quando a fonte japonesa carregou (classe "pronto"). `vermelho` = índice a partir do qual fica vermelho.
+interface Props { texto: string; vermelho?: number; class?: string }
+const { texto, vermelho = 99, class: cls = "" } = Astro.props;
+---
+<span aria-hidden="true" lang="ja" class={`jp-titulo flex items-center font-jp font-black leading-none ${cls}`}>
+  {[...texto].map((l, i) =>
+    l === "・" ? <span class="jp-ponto" style={`--i:${i}`} />
+      : <span class={`jp-letra ${i >= vermelho ? "jp-hot" : ""}`} style={`--i:${i}`}>{l}</span>,
+  )}
+</span>

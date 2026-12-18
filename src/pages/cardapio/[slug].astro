@@ -1,0 +1,62 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import TopoPagina from "@/components/TopoPagina.astro";
+import Produtos from "@/components/Produtos";
+import { CATEGORIAS, capaDe, type Categoria } from "@/data/categorias";
+import { SITE, brl, waLink } from "@/data/site";
+
+export function getStaticPaths() {
+  return CATEGORIAS.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: Categoria };
+const precos = c.itens.map((i) => i.preco);
+const min = Math.min(...precos), max = Math.max(...precos);
+const outras = CATEGORIAS.filter((x) => x.id !== c.id && x.id !== "adicionais");
+const faq = [
+  { p: `Quanto custa ${c.titulo.toLowerCase()} na Galo Hot?`, r: `Na Galo Hot, em ${SITE.cidade} – RJ, ${c.titulo.toLowerCase()} vai de ${brl(min)} a ${brl(max)}, com ${c.itens.length} opções no cardápio.` },
+  { p: `A Galo Hot entrega ${c.titulo.toLowerCase()} em ${SITE.cidade}?`, r: `Sim. O delivery funciona ${SITE.horario.toLowerCase()}; o pedido feito no site vai direto para o WhatsApp do restaurante, que confirma a taxa (${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)}, conforme a distância).` },
+];
+const schema = [
+  { "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.p, acceptedAnswer: { "@type": "Answer", text: f.r } })) },
+  { "@type": "ItemList", name: `${c.titulo} — Galo Hot`, itemListElement: c.itens.map((i, k) => ({ "@type": "ListItem", position: k + 1, item: { "@type": "MenuItem", name: i.nome, ...(i.desc ? { description: i.desc } : {}), ...(i.foto ? { image: SITE.url + i.foto } : {}), offers: { "@type": "Offer", price: i.preco.toFixed(2), priceCurrency: "BRL" } } })) },
+];
+---
+<Layout
+  title={`${c.titulo} em Cordeiro – RJ | Galo Hot`}
+  description={`${c.intro} ${c.itens.length} opções de ${brl(min)} a ${brl(max)}. Peça pelo site da Galo Hot, delivery em Cordeiro – RJ.`}
+  trilha={[{ nome: "Cardápio", url: "/cardapio/" }, { nome: c.titulo, url: `/cardapio/${c.slug}/` }]}
+  schema={schema}
+  imagem={capaDe(c)}
+>
+  <TopoPagina jp={c.jp} leitura={c.leitura} titulo={`${c.titulo} em ${SITE.cidade}`} intro={c.intro} foto={capaDe(c)}>
+    <p class="mt-6 inline-flex flex-wrap gap-x-6 gap-y-1 text-sm text-white/70"><span><b class="text-white">{c.itens.length}</b> opções</span><span>de <b class="text-white">{brl(min)}</b> a <b class="text-white">{brl(max)}</b></span></p>
+  </TopoPagina>
+
+  <section class="mx-auto max-w-7xl px-5 py-12 sm:py-16">
+    <h2 class="sr-only">{c.titulo}: opções e preços</h2>
+    <Produtos client:visible itens={c.itens} kanji={c.jp} />
+  </section>
+
+  <section class="border-t border-border bg-black/40 py-14">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2">
+      <div>
+        <p class="eyebrow">Dúvidas</p>
+        <div class="mt-4 divide-y divide-border border-y border-border">
+          {faq.map((f) => (
+            <details class="group py-4"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium"><h2>{f.p}</h2><span class="text-2xl text-primary transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-2 text-muted-foreground">{f.r}</p></details>
+          ))}
+        </div>
+        <a href={waLink(`Olá, Galo Hot! Tenho uma dúvida sobre ${c.titulo.toLowerCase()}.`)} target="_blank" rel="noopener" class="mt-6 inline-block rounded-full bg-[#25d366] px-6 py-3 font-semibold text-black">Perguntar no WhatsApp</a>
+      </div>
+      <div>
+        <p class="eyebrow">Veja também</p>
+        <ul class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {outras.map((o) => (
+            <li><a href={`/cardapio/${o.slug}/`} class="group flex items-center gap-3 rounded-2xl border border-border bg-card p-3 transition hover:border-primary/60">
+              <span aria-hidden="true" class="font-jp text-lg font-bold text-primary">{o.jp}</span><span class="text-sm font-semibold leading-tight">{o.titulo}</span></a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>

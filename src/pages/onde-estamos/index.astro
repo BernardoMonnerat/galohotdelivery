@@ -1,0 +1,44 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import TopoPagina from "@/components/TopoPagina.astro";
+import { SITE, FAQ, brl, waLink } from "@/data/site";
+const mapa = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`Galo Hot, ${SITE.endereco}, ${SITE.cidade} RJ`);
+const embed = "https://www.google.com/maps?output=embed&q=" + encodeURIComponent(`Trade Center, Rua Werveton Vieira Soares, ${SITE.cidade} RJ`);
+---
+<Layout
+  title="Onde fica a Galo Hot | endereço, horário e entrega em Cordeiro – RJ"
+  description={`Galo Hot: ${SITE.endereco}, ${SITE.cidade} – RJ. Delivery ${SITE.horario.toLowerCase()}, rodízio ${SITE.rodizioDias.toLowerCase()}. Taxa de ${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)}. WhatsApp ${SITE.telefoneVisivel}.`}
+  trilha={[{ nome: "Onde estamos", url: "/onde-estamos/" }]}
+  schema={[{ "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.p, acceptedAnswer: { "@type": "Answer", text: f.r } })) }]}
+  imagem="/instagram/fachada.webp"
+>
+  <TopoPagina jp="地図" leitura="chizu · mapa" titulo="Trade Center, Cordeiro – RJ" intro={`${SITE.endereco}. Delivery, retirada e rodízio no salão.`} foto="/instagram/fachada.webp" />
+
+  <section class="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-2">
+    <div>
+      <dl class="grid grid-cols-2 gap-3 text-sm">
+        <div class="rounded-2xl border border-border bg-card p-5"><dt class="text-muted-foreground">Delivery</dt><dd class="mt-1 text-lg font-semibold">Qui a dom<br />18h30 às 23h</dd></div>
+        <div class="rounded-2xl border border-border bg-card p-5"><dt class="text-muted-foreground">Rodízio no salão</dt><dd class="mt-1 text-lg font-semibold">{SITE.rodizioDias}</dd></div>
+        <div class="rounded-2xl border border-border bg-card p-5"><dt class="text-muted-foreground">Taxa de entrega</dt><dd class="mt-1 text-lg font-semibold">{brl(SITE.taxaMin)} a {brl(SITE.taxaMax)}</dd></div>
+        <div class="rounded-2xl border border-border bg-card p-5"><dt class="text-muted-foreground">Tempo de entrega</dt><dd class="mt-1 text-lg font-semibold">{SITE.tempo}</dd></div>
+      </dl>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="rounded-full bg-[#25d366] px-6 py-3 font-semibold text-black">WhatsApp {SITE.telefoneVisivel}</a>
+        <a href={mapa} target="_blank" rel="noopener" class="rounded-full border border-white/20 px-6 py-3 font-semibold transition hover:border-primary hover:text-primary">Abrir no Google Maps</a>
+        <a href={SITE.instagram} target="_blank" rel="noopener" class="rounded-full border border-white/20 px-6 py-3 font-semibold transition hover:border-primary hover:text-primary">Instagram</a>
+      </div>
+    </div>
+    <iframe title="Mapa do Trade Center de Cordeiro" src={embed} loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="h-80 w-full rounded-3xl border border-border grayscale-[.6] invert-[.9] hue-rotate-180 lg:h-full"></iframe>
+  </section>
+
+  <section class="border-t border-border bg-black/40 py-14">
+    <div class="mx-auto max-w-3xl px-5">
+      <h2 class="font-display text-3xl">Perguntas frequentes</h2>
+      <div class="mt-6 divide-y divide-border border-y border-border">
+        {FAQ.map((f) => (
+          <details class="group py-4"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium"><h3>{f.p}</h3><span class="text-2xl text-primary transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-2 text-muted-foreground">{f.r}</p></details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

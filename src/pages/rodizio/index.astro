@@ -1,0 +1,51 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import TopoPagina from "@/components/TopoPagina.astro";
+import { SITE, RODIZIO, brl, waLink } from "@/data/site";
+const faq = [
+  { p: "Quanto custa o rodízio da Galo Hot?", r: `${RODIZIO.map((r) => `${r.nome}: ${brl(r.preco)}`).join("; ")}. Valores do cardápio oficial.` },
+  { p: "Quais dias tem rodízio japonês em Cordeiro?", r: `Na Galo Hot o rodízio é de ${SITE.rodizioDias.toLowerCase()}, no salão do Trade Center de Cordeiro (${SITE.endereco}).` },
+  { p: "O rodízio vai para delivery?", r: "Não. O rodízio é só no salão. Para casa, peça combos pelo site." },
+];
+---
+<Layout
+  title="Rodízio japonês em Cordeiro – RJ | Galo Hot, Trade Center"
+  description={`Rodízio japonês na Galo Hot, Trade Center de Cordeiro – RJ, de ${SITE.rodizioDias.toLowerCase()}. ${RODIZIO.map((r) => `${r.nome} ${brl(r.preco)}`).join(", ")}.`}
+  trilha={[{ nome: "Rodízio", url: "/rodizio/" }]}
+  schema={[{ "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.p, acceptedAnswer: { "@type": "Answer", text: f.r } })) }]}
+  imagem="/instagram/salao.webp"
+>
+  <TopoPagina jp="食べ放題" leitura="tabehōdai · à vontade" titulo={`Rodízio japonês, ${SITE.rodizioDias.toLowerCase()}`} intro="No salão do Trade Center de Cordeiro. Escolha a sua opção e é só chegar." foto="/instagram/salao.webp" vermelho={2} />
+
+  <section class="mx-auto max-w-7xl px-5 py-14 sm:py-20">
+    <ul class="grid gap-4 md:grid-cols-3">
+      {RODIZIO.map((r, i) => (
+        <li class={`relative overflow-hidden rounded-[2rem] border p-8 ${i === 2 ? "border-primary bg-primary/10" : "border-border bg-card"}`}>
+          <span aria-hidden="true" class="absolute -right-3 -top-5 font-jp text-[7rem] font-black leading-none text-primary/15">{["半", "全", "特"][i]}</span>
+          <p class="relative text-sm font-semibold uppercase tracking-[.2em] text-primary">{r.nome.replace("Rodízio ", "")}</p>
+          <p class="relative mt-3 font-display text-5xl tabular-nums">{brl(r.preco)}</p>
+          <p class="relative mt-2 text-sm text-muted-foreground">no salão</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-4 text-sm text-muted-foreground">O que entra em cada opção é explicado pela equipe no salão ou pelo WhatsApp.</p>
+
+    <div class="mt-14 grid gap-4 sm:grid-cols-3">
+      <img src="/instagram/salao.webp" alt="Salão da Galo Hot com mesas vermelhas" loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-3xl object-cover" />
+      <img src="/instagram/combinado.webp" alt="Combinado de sushi da Galo Hot" loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-3xl object-cover sm:mt-10" />
+      <img src="/instagram/fachada.webp" alt="Fachada da Galo Hot no Trade Center de Cordeiro" loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-3xl object-cover" />
+    </div>
+  </section>
+
+  <section class="border-t border-border bg-black/40 py-14">
+    <div class="mx-auto max-w-3xl px-5">
+      <h2 class="font-display text-3xl">Dúvidas sobre o rodízio</h2>
+      <div class="mt-6 divide-y divide-border border-y border-border">
+        {faq.map((f) => (
+          <details class="group py-4"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium"><h3>{f.p}</h3><span class="text-2xl text-primary transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-2 text-muted-foreground">{f.r}</p></details>
+        ))}
+      </div>
+      <a href={waLink("Olá, Galo Hot! Quero saber sobre o rodízio.")} target="_blank" rel="noopener" class="mt-8 inline-block rounded-full bg-[#25d366] px-6 py-3 font-semibold text-black">Falar sobre o rodízio no WhatsApp</a>
+    </div>
+  </section>
+</Layout>

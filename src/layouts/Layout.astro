@@ -1,0 +1,164 @@
+---
+import "@/styles/global.css";
+import Cart from "@/components/Cart";
+import StatusBadge from "@/components/StatusBadge";
+import { ClientRouter } from "astro:transitions";
+import { SITE, ABAS, RODIZIO, waLink } from "@/data/site";
+
+interface Props {
+  title: string;
+  description: string;
+  schema?: object[];
+  /** Trilha (início › cardápio › hot roll): vira BreadcrumbList para o Google. */
+  trilha?: { nome: string; url: string }[];
+  /** Coloca o cardápio inteiro nos dados estruturados (só na inicial e no /cardapio/, para não repetir em toda página). */
+  menuCompleto?: boolean;
+  imagem?: string;
+}
+const { title, description, schema = [], trilha = [], menuCompleto = false, imagem = "/og.jpg" } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+
+// Restaurante + cardápio completo em dados estruturados (Google e IAs leem preços, horário e endereço).
+const restaurante = {
+  "@type": "Restaurant",
+  "@id": `${SITE.url}/#restaurante`,
+  name: SITE.nome,
+  alternateName: SITE.japones,
+  url: SITE.url + "/",
+  image: SITE.url + "/og.jpg",
+  logo: SITE.url + "/logo.png",
+  telephone: "+55 22 99762-6851",
+  servesCuisine: ["Japonesa", "Sushi"],
+  priceRange: "R$ 20–150",
+  address: { "@type": "PostalAddress", streetAddress: SITE.endereco, addressLocality: SITE.cidade, addressRegion: SITE.uf, addressCountry: "BR" },
+  openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Thursday", "Friday", "Saturday", "Sunday"], opens: SITE.abre, closes: SITE.fecha }],
+  sameAs: [SITE.instagram, SITE.menudino],
+  potentialAction: { "@type": "OrderAction", target: { "@type": "EntryPoint", urlTemplate: SITE.url + "/cardapio/" } },
+  hasMenu: !menuCompleto ? SITE.url + "/cardapio/" : {
+    "@type": "Menu",
+    name: "Cardápio Galo Hot",
+    hasMenuSection: ABAS.map((a) => ({
+      "@type": "MenuSection",
+      name: a.nome,
+      hasMenuItem: a.itens.map((i) => ({ "@type": "MenuItem", name: i.nome, ...(i.desc ? { description: i.desc } : {}), offers: { "@type": "Offer", price: i.preco.toFixed(2), priceCurrency: "BRL" } })),
+    })).concat([{ "@type": "MenuSection", name: "Rodízio (no salão)", hasMenuItem: RODIZIO.map((r) => ({ "@type": "MenuItem", name: r.nome, offers: { "@type": "Offer", price: r.preco.toFixed(2), priceCurrency: "BRL" } })) }] as any),
+  },
+};
+const migalhas = trilha.length
+  ? [{ "@type": "BreadcrumbList", itemListElement: [{ nome: "Início", url: "/" }, ...trilha].map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.nome, item: SITE.url + t.url })) }]
+  : [];
+const ld = { "@context": "https://schema.org", "@graph": [restaurante, { "@type": "WebSite", url: SITE.url + "/", name: SITE.nome, inLanguage: "pt-BR" }, ...migalhas, ...schema] };
+const nav = [
+  { href: "/cardapio/", label: "Cardápio" },
+  { href: "/combos/", label: "Combos" },
+  { href: "/monte-sua-noite/", label: "Monte sua noite" },
+  { href: "/rodizio/", label: "Rodízio" },
+  { href: "/onde-estamos/", label: "Onde estamos" },
+];
+---
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {!SITE.indexar && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="geo.region" content="BR-RJ" />
+    <meta name="geo.placename" content="Cordeiro" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content={SITE.nome} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={SITE.url + imagem} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    <ClientRouter />
+  </head>
+  <body class="min-h-screen">
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-primary focus:px-4 focus:py-2 focus:text-white">Pular para o conteúdo</a>
+    <header transition:persist="topo" class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-background/75 backdrop-blur-md">
+      <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-5">
+        <a href="/" class="flex items-center gap-2.5">
+          <svg viewBox="0 0 64 64" class="size-9" aria-hidden="true"><mask id="mk"><rect width="64" height="64" fill="#fff" /><rect y="39" width="64" height="3.5" fill="#000" /><rect y="46" width="64" height="3.5" fill="#000" /></mask><circle cx="32" cy="32" r="24" fill="#fc2420" mask="url(#mk)" /></svg>
+          <span class="leading-none"><span class="block font-display text-lg tracking-wide">Galo Hot</span><span class="block font-jp text-[10px] tracking-[.35em] text-primary">ガロ・ホット</span></span>
+        </a>
+        <nav class="hidden items-center gap-7 text-sm text-white/75 lg:flex" aria-label="Principal">
+          {nav.map((n) => <a href={n.href} data-nav class="relative py-1 transition hover:text-primary">{n.label}</a>)}
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="hidden rounded-full border border-primary/60 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-botao hover:text-white sm:inline-block">WhatsApp</a>
+          <button id="menu-btn" class="grid size-10 place-items-center rounded-full bg-card lg:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-m">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="menu-m" hidden class="border-t border-border bg-background px-5 pb-5 lg:hidden" aria-label="Menu móvel">
+        {nav.map((n) => <a href={n.href} class="block border-b border-border py-3.5 font-display text-xl">{n.label}</a>)}
+        <StatusBadge client:idle className="mt-4" />
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      {trilha.length > 0 && (
+        <nav aria-label="Você está em" class="mx-auto max-w-7xl px-5 pt-[88px] text-xs text-muted-foreground">
+          <a href="/" class="hover:text-primary">Início</a>
+          {trilha.map((t, i) => <> <span aria-hidden="true">›</span> {i === trilha.length - 1 ? <span aria-current="page" class="text-white/80">{t.nome}</span> : <a href={t.url} class="hover:text-primary">{t.nome}</a>}</>)}
+        </nav>
+      )}
+      <slot />
+    </main>
+
+    <footer class="border-t border-border bg-black">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-5 py-12 md:grid-cols-4 md:gap-10 md:py-14">
+        <div class="col-span-2 md:col-span-1">
+          <img src="/logo.png" alt="Galo Hot" width="600" height="600" class="size-28" loading="lazy" />
+        </div>
+        <div>
+          <p class="eyebrow">Horário</p>
+          <p class="mt-3 text-sm text-white/80">Delivery: {SITE.horario.toLowerCase()}<br />Rodízio: {SITE.rodizioDias.toLowerCase()}</p>
+        </div>
+        <div>
+          <p class="eyebrow">Endereço</p>
+          <p class="mt-3 text-sm text-white/80">{SITE.endereco}<br />{SITE.cidade} – {SITE.uf}</p>
+        </div>
+        <div>
+          <p class="eyebrow">Contato</p>
+          <ul class="mt-3 space-y-2 text-sm text-white/80">
+            {nav.map((n) => <li><a class="hover:text-primary" href={n.href}>{n.label}</a></li>)}
+            <li><a class="hover:text-primary" href={waLink("Olá, Galo Hot!")} target="_blank" rel="noopener">WhatsApp {SITE.telefoneVisivel}</a></li>
+            <li><a class="hover:text-primary" href={SITE.instagram} target="_blank" rel="noopener">Instagram @galohotdelivery</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="border-t border-white/5 px-5 py-6 text-center text-xs text-white/60">© {new Date().getFullYear()} Galo Hot · Cordeiro – RJ. Preços do cardápio oficial; o total e a taxa de entrega são confirmados pelo restaurante no WhatsApp.</p>
+    </footer>
+
+    <Cart client:idle transition:persist="pedido" />
+
+    <script>
+      // O cabeçalho fica entre as páginas (transition:persist), então o botão do menu só é ligado uma vez.
+      const b = document.getElementById("menu-btn")!, m = document.getElementById("menu-m")!;
+      b.addEventListener("click", () => { m.hidden = !m.hidden; b.setAttribute("aria-expanded", String(!m.hidden)); });
+      m.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => (m.hidden = true)));
+      // A cada página: marca o item do menu e anima o que entra na tela.
+      document.addEventListener("astro:page-load", () => {
+        document.querySelectorAll<HTMLAnchorElement>("[data-nav]").forEach((a) => a.toggleAttribute("data-atual", location.pathname.startsWith(a.pathname)));
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+        document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+        // Título japonês: só anima depois que a fonte japonesa chegou (senão aparece com a letra errada).
+        const tits = document.querySelectorAll<HTMLElement>(".jp-titulo:not(.pronto)");
+        if (tits.length) {
+          const vai = () => tits.forEach((t) => t.classList.add("pronto"));
+          const texto = [...tits].map((t) => t.textContent).join("");
+          Promise.race([document.fonts.load(`900 1em "Noto Serif JP"`, texto), new Promise((r) => setTimeout(r, 1500))]).then(vai, vai);
+        }
+      });
+    </script>
+  </body>
+</html>

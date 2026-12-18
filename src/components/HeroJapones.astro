@@ -1,0 +1,81 @@
+---
+// Abertura: "ガロ・ホット" (Galo Hot em japonês, como no logo) gigante, pintada letra a letra, o sol vermelho do logo
+// nascendo atrás e uma palavra japonesa que troca embaixo. Sem React: HTML + um script pequeno (mais rápido no celular).
+import JpTitulo from "@/components/JpTitulo.astro";
+import StatusBadge from "@/components/StatusBadge";
+import { MENOR_COMBO, SITE, brl } from "@/data/site";
+
+const PALAVRAS = [
+  { jp: "寿司", pt: "sushi" },
+  { jp: "熱々", pt: "quentinho" },
+  { jp: "刺身", pt: "sashimi" },
+  { jp: "手巻き", pt: "temaki" },
+  { jp: "巻き寿司", pt: "maki" },
+  { jp: "美味しい", pt: "delicioso" },
+];
+---
+<section class="ondas relative min-h-[100svh] w-full overflow-hidden bg-background">
+  <div aria-hidden="true" class="sol pointer-events-none absolute left-1/2 top-[46%] -translate-x-1/2 -translate-y-1/2">
+    <div class="absolute inset-[-25%] rounded-full bg-[radial-gradient(closest-side,rgb(252_36_32/.35),transparent)]"></div>
+    <svg viewBox="0 0 200 200" class="relative size-[min(78vw,620px)]">
+      <defs>
+        <mask id="sol-corte"><rect width="200" height="200" fill="white" /><rect y="124" width="200" height="9" fill="black" /><rect y="145" width="200" height="9" fill="black" /></mask>
+        <radialGradient id="sol-luz" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#ff4a3a" /><stop offset="1" stop-color="#d9140f" /></radialGradient>
+      </defs>
+      <circle cx="100" cy="100" r="96" fill="url(#sol-luz)" mask="url(#sol-corte)" />
+    </svg>
+  </div>
+
+  <p aria-hidden="true" class="vertical pointer-events-none absolute right-[3vw] top-24 hidden font-jp text-[clamp(1.4rem,2.4vw,2.4rem)] font-bold tracking-[.4em] text-white/25 md:block">いらっしゃいませ</p>
+  <p aria-hidden="true" class="vertical pointer-events-none absolute left-[3vw] top-28 hidden font-jp text-sm tracking-[.6em] text-primary/70 lg:block">日本料理・コルデイロ</p>
+
+  <div class="relative z-10 mx-auto flex min-h-[100svh] max-w-7xl flex-col items-center justify-center px-5 pb-16 pt-[92px] text-center">
+    <StatusBadge client:idle />
+
+    <h1 class="mt-5">
+      <span class="sr-only">Galo Hot, restaurante japonês e delivery de sushi em Cordeiro – RJ</span>
+      <JpTitulo texto={SITE.japones} vermelho={3} class="jp-grande justify-center" />
+    </h1>
+    <p aria-hidden="true" class="jp-sub mt-2 font-display text-[clamp(1.1rem,2.6vw,2rem)] tracking-[.55em] text-white/85">GALO&nbsp;HOT</p>
+
+    <div class="mt-7 flex items-baseline gap-4" aria-hidden="true" data-palavras={JSON.stringify(PALAVRAS)}>
+      <span data-jp class="jp-palavra font-jp text-[clamp(2.4rem,7vw,5.2rem)] font-bold leading-none text-white" lang="ja">{PALAVRAS[0].jp}</span>
+      <span data-pt class="jp-palavra-pt text-sm font-semibold uppercase tracking-[.3em] text-primary">{PALAVRAS[0].pt}</span>
+    </div>
+
+    <p class="mt-6 max-w-xl text-base text-white/80 sm:text-lg">
+      Restaurante japonês em <strong class="text-white">Cordeiro</strong>. Hot rolls, combos, temakis e rodízio, agora com pedido pelo site e entrega na sua casa.
+    </p>
+    <div class="mt-7 flex flex-wrap justify-center gap-3">
+      <a href="/monte-sua-noite/" class="rounded-full bg-botao px-7 py-4 font-semibold text-white shadow-[0_18px_40px_-14px] shadow-primary transition hover:-translate-y-0.5">Monte sua noite</a>
+      <a href="/cardapio/" class="rounded-full border border-white/25 bg-black/40 px-7 py-4 font-semibold transition hover:border-primary hover:text-primary">Ver cardápio</a>
+    </div>
+    <dl class="mt-7 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-white/75">
+      <div><dt class="inline">Combos desde </dt><dd class="inline font-semibold text-white">{brl(MENOR_COMBO)}</dd></div>
+      <div><dt class="inline">Delivery </dt><dd class="inline font-semibold text-white">qui a dom · 18h30–23h</dd></div>
+      <div><dt class="inline">{SITE.cidade} – </dt><dd class="inline font-semibold text-white">{SITE.uf}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<script>
+  // Troca a palavra japonesa embaixo do título a cada 2,6 s (para ao sair da página e com "menos movimento").
+  let timer: ReturnType<typeof setInterval> | undefined;
+  document.addEventListener("astro:page-load", () => {
+    clearInterval(timer);
+    const box = document.querySelector<HTMLElement>("[data-palavras]");
+    if (!box || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const lista: { jp: string; pt: string }[] = JSON.parse(box.dataset.palavras!);
+    const jp = box.querySelector<HTMLElement>("[data-jp]")!, pt = box.querySelector<HTMLElement>("[data-pt]")!;
+    let k = 0;
+    timer = setInterval(() => {
+      if (document.hidden) return;
+      k = (k + 1) % lista.length;
+      for (const [el, txt] of [[jp, lista[k].jp], [pt, lista[k].pt]] as const) {
+        el.textContent = txt;
+        el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+      }
+    }, 2600);
+  });
+  document.addEventListener("astro:before-swap", () => clearInterval(timer));
+</script>
