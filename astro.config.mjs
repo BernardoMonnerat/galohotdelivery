@@ -6,6 +6,6 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   site: "https://galo-hot.vercel.app",
   trailingSlash: "always",
-  integrations: [react(), sitemap()],
+  integrations: [react(), sitemap({ filter: (u) => !/\/(pedido|painel)\//.test(u) })],
   vite: { plugins: [tailwindcss()] },
 });

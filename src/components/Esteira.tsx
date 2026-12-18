@@ -49,7 +49,7 @@ export default function Esteira() {
       speed={28}
       onAdd={(item) => {
         const p = TODOS.find((x) => x.id === item.id)!;
-        actions.add({ titulo: p.nome, detalhes: [], unit: p.preco });
+        actions.add({ titulo: p.nome, detalhes: [], unit: p.preco, ref: { tipo: "item", id: p.id } });
       }}
       labels={{ add: "Colocar no pedido", close: "Fechar", previous: "Prato anterior", next: "Próximo prato", pause: "Pausar esteira" }}
       action={

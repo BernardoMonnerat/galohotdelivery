@@ -1,0 +1,12 @@
+---
+// Acompanhar o pedido feito pelo site (/pedido/?id=...). Fora do Google: cada link é de um cliente.
+import Layout from "@/layouts/Layout.astro";
+import TopoPagina from "@/components/TopoPagina.astro";
+import Acompanhar from "@/components/Acompanhar";
+---
+<Layout title="Seu pedido | Galo Hot" description="Acompanhe o seu pedido da Galo Hot." semIndice>
+  <TopoPagina jp="ご注文" leitura="go-chumon · seu pedido" titulo="Acompanhe seu pedido" intro="Esta página atualiza sozinha. Pode deixar aberta." />
+  <section class="mx-auto max-w-7xl px-5 py-12 sm:py-16">
+    <Acompanhar client:load />
+  </section>
+</Layout>

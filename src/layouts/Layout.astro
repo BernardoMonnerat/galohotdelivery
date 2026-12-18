@@ -14,8 +14,10 @@ interface Props {
   /** Coloca o cardápio inteiro nos dados estruturados (só na inicial e no /cardapio/, para não repetir em toda página). */
   menuCompleto?: boolean;
   imagem?: string;
+  /** Página que nunca vai para o Google (pedido do cliente, painel do restaurante). */
+  semIndice?: boolean;
 }
-const { title, description, schema = [], trilha = [], menuCompleto = false, imagem = "/og.jpg" } = Astro.props;
+const { title, description, schema = [], trilha = [], menuCompleto = false, imagem = "/og.jpg", semIndice = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 
 // Restaurante + cardápio completo em dados estruturados (Google e IAs leem preços, horário e endereço).
@@ -63,7 +65,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {!SITE.indexar && <meta name="robots" content="noindex" />}
+    {(!SITE.indexar || semIndice) && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#09090b" />
     <meta name="geo.region" content="BR-RJ" />

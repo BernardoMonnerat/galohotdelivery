@@ -4,3 +4,4 @@ dist
 .env*
 referencias/
 .astro
+privado/

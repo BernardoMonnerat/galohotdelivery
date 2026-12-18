@@ -17,7 +17,7 @@ export default function MonteCombo() {
   const resumo = useMemo(() => escolhidas.map((a) => `${q[a.id]}x ${a.nome}`), [q]);
 
   const colocar = () => {
-    actions.add({ titulo: `Combo montado (${pecas} peças)`, detalhes: resumo, unit: total });
+    actions.add({ titulo: `Combo montado (${pecas} peças)`, detalhes: resumo, unit: total, ref: { tipo: "monte", pecas: Object.fromEntries(escolhidas.map((a) => [a.id, q[a.id]])) } });
     setQ({});
   };
 

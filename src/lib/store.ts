@@ -1,14 +1,17 @@
 // Estado compartilhado entre as "ilhas" React da página (carrinho e disponibilidade ao vivo).
 // Módulos ES são únicos por página, então todas as ilhas enxergam o mesmo objeto.
 import { useSyncExternalStore } from "react";
-import { SITE } from "@/data/loja";
 
+/** O que o servidor precisa para conferir o preço: um item do cardápio (com observação) ou um combo montado
+ *  (peças avulsas → quantidade de peças). */
+export type Ref = { tipo: "item"; id: string; obs?: string } | { tipo: "monte"; pecas: Record<string, number> };
 export type CartLine = {
   key: string;
   titulo: string;
   detalhes: string[];
   unit: number;
   qtd: number;
+  ref: Ref;
 };
 
 type State = {
@@ -35,7 +38,8 @@ function set(patch: Partial<State>) {
 if (typeof window !== "undefined") {
   try {
     const saved = JSON.parse(localStorage.getItem("galohot-cart") || "[]");
-    if (Array.isArray(saved)) state = { ...state, cart: saved };
+    // linhas de versões antigas (sem ref) não dão para conferir no servidor: ficam de fora
+    if (Array.isArray(saved)) state = { ...state, cart: saved.filter((l) => l && l.ref) };
   } catch {}
 }
 
@@ -81,25 +85,4 @@ function toast(msg: string) {
 // Por isso aberto/fechado sai do horário de delivery (statusLoja). Mantido como função vazia para as ilhas não mudarem.
 export async function loadLive() {}
 
-/** Aberto agora pelo horário de delivery? Calculado no fuso de Brasília. */
-export function statusLoja(now = new Date()) {
-  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(now);
-  const get = (t: string) => parts.find((p) => p.type === t)?.value || "";
-  const dia = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
-  const min = Number(get("hour")) * 60 + Number(get("minute"));
-  const toMin = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3));
-  const aberto = SITE.dias.includes(dia) && min >= toMin(SITE.abre) && min < toMin(SITE.fecha);
-  let prox = "";
-  if (!aberto) {
-    const nomes = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
-    const h = SITE.abre.replace(":", "h");
-    for (let k = 0; k < 8; k++) {
-      const d = (dia + k) % 7;
-      if (SITE.dias.includes(d) && (k > 0 || min < toMin(SITE.abre))) {
-        prox = k === 0 ? `Abre hoje às ${h}` : k === 1 ? `Abre amanhã às ${h}` : `Abre ${nomes[d]} às ${h}`;
-        break;
-      }
-    }
-  }
-  return { aberto, prox };
-}
+export { statusLoja } from "./regras.js";

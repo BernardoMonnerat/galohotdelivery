@@ -1,0 +1,18 @@
+---
+// Painel do restaurante (/painel/): sem cabeçalho, sacola nem rodapé do site. Fora do Google.
+import "@/styles/global.css";
+import Painel from "@/components/Painel";
+---
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Painel Galo Hot</title>
+  </head>
+  <body class="min-h-screen">
+    <Painel client:load />
+  </body>
+</html>

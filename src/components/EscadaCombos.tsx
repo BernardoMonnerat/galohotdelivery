@@ -41,7 +41,7 @@ export default function EscadaCombos() {
             <p className="text-3xl font-semibold tabular-nums">{brl(c.preco)}</p>
             <p className="text-xs text-muted-foreground">{brl(c.preco / c.pecas!)} por peça</p>
           </div>
-          <button onClick={() => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco })} className="rounded-full bg-botao px-6 py-3 font-semibold text-white transition hover:brightness-110">Quero esse</button>
+          <button onClick={() => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco, ref: { tipo: "item", id: c.id } })} className="rounded-full bg-botao px-6 py-3 font-semibold text-white transition hover:brightness-110">Quero esse</button>
         </div>
       </div>
     </div>

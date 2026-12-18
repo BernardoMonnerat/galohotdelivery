@@ -1,5 +1,6 @@
 // Dados fixos da loja (sem o cardápio): usados pelo pedido e pelo selo "aberto", que aparecem em todas as páginas.
 // O cardápio fica em site.ts, para não pesar nas páginas que não precisam dele.
+import { HORARIO } from "../lib/regras.js";
 
 export const SITE = {
   url: "https://galo-hot.vercel.app", // trocar quando tiver domínio próprio
@@ -16,10 +17,12 @@ export const SITE = {
   endereco: "Rua Werveton Vieira Soares, Trade Center",
   horario: "Quinta a domingo, das 18h30 às 23h",
   rodizioDias: "Quarta a domingo",
-  // 0=dom ... 6=sáb (delivery, pela bio do Instagram)
-  dias: [0, 4, 5, 6],
-  abre: "18:30",
-  fecha: "23:00",
+  // dias e horário do delivery ficam em src/lib/regras.js (o servidor usa os mesmos)
+  dias: HORARIO.dias,
+  abre: HORARIO.abre,
+  fecha: HORARIO.fecha,
+  // true = pedidos pelo site ainda em demonstração (aviso na sacola). Trocar para false quando a Galo Hot usar o painel.
+  pedidosEmTeste: true,
   // no MenuDino a taxa vai de R$ 5 a R$ 30 conforme a distância, e o tempo de 30 a 140 min
   taxaMin: 5,
   taxaMax: 30,

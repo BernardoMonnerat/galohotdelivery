@@ -68,8 +68,8 @@ export default function MonteSuaNoite() {
   const total = combos.reduce((s, c) => s + c.preco, 0) + (ob.item ? ob.item.preco * qtdBeb : 0);
 
   const colocar = () => {
-    combos.forEach((c) => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco }, 1, true));
-    if (ob.item && qtdBeb) actions.add({ titulo: ob.item.nome, detalhes: [], unit: ob.item.preco }, qtdBeb, true);
+    combos.forEach((c) => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco, ref: { tipo: "item", id: c.id } }, 1, true));
+    if (ob.item && qtdBeb) actions.add({ titulo: ob.item.nome, detalhes: [], unit: ob.item.preco, ref: { tipo: "item", id: ob.item.id } }, qtdBeb, true);
     actions.openCart(true);
   };
 

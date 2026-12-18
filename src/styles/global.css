@@ -151,3 +151,8 @@ body { background: var(--color-background); color: var(--color-foreground); font
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
   .ficha, .ficha-fundo, .noite-foto { animation: none; }
 }
+
+/* Página do pedido: a etapa atual pulsa */
+.pedido-pulsa { animation: pedidoPulsa 1.6s ease-in-out infinite; }
+@keyframes pedidoPulsa { 50% { box-shadow: 0 0 0 10px rgb(252 36 32 / 0); } 0%, 100% { box-shadow: 0 0 0 0 rgb(252 36 32 / .55); } }
+@media (prefers-reduced-motion: reduce) { .pedido-pulsa { animation: none; } }

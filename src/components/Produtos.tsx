@@ -29,7 +29,7 @@ export default function Produtos({ itens, kanji = "寿司" }: { itens: Item[]; k
               </button>
               <div className="mt-auto flex items-center justify-between px-3.5 pb-3.5 pt-3 sm:px-4">
                 <b className="tabular-nums">{brl(p.preco)}</b>
-                <button onClick={() => actions.add({ titulo: p.nome, detalhes: [], unit: p.preco })} aria-label={`Adicionar ${p.nome}`}
+                <button onClick={() => actions.add({ titulo: p.nome, detalhes: [], unit: p.preco, ref: { tipo: "item", id: p.id } })} aria-label={`Adicionar ${p.nome}`}
                   className="grid size-10 place-items-center rounded-full bg-botao text-white transition hover:scale-110 active:scale-95"><Plus className="size-5" /></button>
               </div>
             </article>
@@ -52,7 +52,7 @@ function Ficha({ p, kanji, fechar }: { p: Item; kanji: string; fechar: () => voi
     return () => { document.body.style.overflow = prev; removeEventListener("keydown", k); };
   }, []);
   const colocar = () => {
-    actions.add({ titulo: p.nome, detalhes: obs.trim() ? [`Obs.: ${obs.trim()}`] : [], unit: p.preco }, qtd);
+    actions.add({ titulo: p.nome, detalhes: obs.trim() ? [`Obs.: ${obs.trim()}`] : [], unit: p.preco, ref: { tipo: "item", id: p.id, ...(obs.trim() && { obs: obs.trim().slice(0, 140) }) } }, qtd);
     fechar();
   };
   return (
