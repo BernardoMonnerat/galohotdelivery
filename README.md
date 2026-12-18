@@ -23,6 +23,5 @@ npm run build      # gera a pasta dist/
 
 ## Publicar
 
-```bash
-npx vercel deploy --prod
-```
+A Vercel está ligada a este repositório: todo envio para a branch `main` publica o site sozinho
+(em 1 a 2 minutos). Envios para outras branches geram um endereço de prévia, sem mexer no site no ar.
