@@ -52,7 +52,7 @@ export default function Acompanhar() {
     <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr]">
       <section aria-live="polite">
         <p className="eyebrow">Pedido nº {p.numero}</p>
-        <h2 className="mt-3 font-display text-5xl leading-[.95] sm:text-6xl">{recusado ? "Não foi aceito" : nomeDaEtapa(p.etapa, p.modo)}</h2>
+        <h2 className="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)] leading-[.95]">{recusado ? "Não foi aceito" : nomeDaEtapa(p.etapa, p.modo)}</h2>
         {p.agendado && p.etapa === "novo" && <p className="mt-3 text-muted-foreground">Feito com a loja fechada: entra na fila da abertura ({p.agendado.replace("Abre", "abre")}).</p>}
         {p.previsao && !recusado && p.etapa !== "concluido" && <p className="mt-3 text-lg">Previsão: <b>{p.previsao}</b></p>}
         {recusado && <p className="mt-3 text-muted-foreground">{p.motivo || "A Galo Hot não conseguiu atender este pedido."} Se quiser, chame no WhatsApp.</p>}

@@ -51,18 +51,18 @@ const migalhas = trilha.length
   : [];
 const ld = { "@context": "https://schema.org", "@graph": [restaurante, { "@type": "WebSite", url: SITE.url + "/", name: SITE.nome, inLanguage: "pt-BR" }, ...migalhas, ...schema] };
 const nav = [
-  { href: "/cardapio/", label: "Cardápio" },
-  { href: "/combos/", label: "Combos" },
-  { href: "/monte-sua-noite/", label: "Monte sua noite" },
-  { href: "/rodizio/", label: "Rodízio" },
-  { href: "/onde-estamos/", label: "Onde estamos" },
+  { href: "/cardapio/", label: "Cardápio", jp: "お品書き" },
+  { href: "/combos/", label: "Combos", jp: "セット" },
+  { href: "/monte-sua-noite/", label: "Monte sua noite", jp: "今夜" },
+  { href: "/rodizio/", label: "Rodízio", jp: "食べ放題" },
+  { href: "/onde-estamos/", label: "Onde estamos", jp: "地図" },
 ];
 ---
 <!doctype html>
 <html lang="pt-BR" class="dark">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
     {(!SITE.indexar || semIndice) && <meta name="robots" content="noindex" />}
@@ -85,7 +85,7 @@ const nav = [
   <body class="min-h-screen">
     <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-primary focus:px-4 focus:py-2 focus:text-white">Pular para o conteúdo</a>
     <header transition:persist="topo" class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-background/75 backdrop-blur-md">
-      <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-5">
+      <div class="relative z-10 mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-5">
         <a href="/" class="flex items-center gap-2.5">
           <svg viewBox="0 0 64 64" class="size-9" aria-hidden="true"><mask id="mk"><rect width="64" height="64" fill="#fff" /><rect y="39" width="64" height="3.5" fill="#000" /><rect y="46" width="64" height="3.5" fill="#000" /></mask><circle cx="32" cy="32" r="24" fill="#fc2420" mask="url(#mk)" /></svg>
           <span class="leading-none"><span class="block font-display text-lg tracking-wide">Galo Hot</span><span class="block font-jp text-[10px] tracking-[.35em] text-primary">ガロ・ホット</span></span>
@@ -95,14 +95,32 @@ const nav = [
         </nav>
         <div class="flex items-center gap-3">
           <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="hidden rounded-full border border-primary/60 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-botao hover:text-white sm:inline-block">WhatsApp</a>
-          <button id="menu-btn" class="grid size-10 place-items-center rounded-full bg-card lg:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-m">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <button id="menu-btn" class="grid size-11 place-items-center rounded-full bg-card lg:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-m">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path class="menu-l1" d="M4 7h16" /><path class="menu-l2" d="M4 12h16" /><path class="menu-l3" d="M4 17h16" />
+            </svg>
           </button>
         </div>
       </div>
-      <nav id="menu-m" hidden class="border-t border-border bg-background px-5 pb-5 lg:hidden" aria-label="Menu móvel">
-        {nav.map((n) => <a href={n.href} class="block border-b border-border py-3.5 font-display text-xl">{n.label}</a>)}
-        <StatusBadge client:idle className="mt-4" />
+      {/* Menu do celular: tela inteira. O cabeçalho tem desfoque, então "fixed" aqui dentro conta a partir dele:
+          por isso altura e largura explícitas, não inset-0. */}
+      <nav id="menu-m" hidden class="menu-cheio ondas fixed left-0 top-0 flex h-[100dvh] w-full flex-col overflow-y-auto overflow-x-hidden bg-background px-6 pb-8 pt-[92px] lg:hidden" aria-label="Menu do celular">
+        <span aria-hidden="true" class="menu-sol pointer-events-none absolute -right-24 bottom-24 size-72 rounded-full bg-[radial-gradient(circle_at_50%_40%,#ff4a3a,#d9140f)] opacity-25"></span>
+        <ul class="relative">
+          {nav.map((n, i) => (
+            <li style={`--i:${i}`} class="menu-item border-b border-white/10">
+              <a href={n.href} data-nav class="flex items-baseline justify-between gap-4 py-5">
+                <span class="font-display text-[clamp(1.9rem,9vw,2.6rem)] leading-none">{n.label}</span>
+                <span lang="ja" aria-hidden="true" class="shrink-0 whitespace-nowrap font-jp text-sm text-primary">{n.jp}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div class="menu-item relative mt-auto space-y-4 pt-8" style="--i:5">
+          <StatusBadge client:idle />
+          <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="flex items-center justify-center rounded-full bg-botao px-6 py-4 font-semibold text-white">Chamar no WhatsApp</a>
+          <p class="text-center text-xs text-white/60">{SITE.horario} · {SITE.cidade} – {SITE.uf}</p>
+        </div>
       </nav>
     </header>
 
@@ -138,7 +156,7 @@ const nav = [
           </ul>
         </div>
       </div>
-      <p class="border-t border-white/5 px-5 py-6 text-center text-xs text-white/60">© {new Date().getFullYear()} Galo Hot · Cordeiro – RJ. Preços do cardápio oficial; o total e a taxa de entrega são confirmados pelo restaurante no WhatsApp.</p>
+      <p class="border-t border-white/5 px-5 py-6 text-center text-xs text-white/60">© {new Date().getFullYear()} Galo Hot · Cordeiro – RJ. Preços do cardápio oficial; a taxa de entrega é confirmada pela Galo Hot ao aceitar o pedido.</p>
     </footer>
 
     <Cart client:idle transition:persist="pedido" />
@@ -146,8 +164,17 @@ const nav = [
     <script>
       // O cabeçalho fica entre as páginas (transition:persist), então o botão do menu só é ligado uma vez.
       const b = document.getElementById("menu-btn")!, m = document.getElementById("menu-m")!;
-      b.addEventListener("click", () => { m.hidden = !m.hidden; b.setAttribute("aria-expanded", String(!m.hidden)); });
-      m.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => (m.hidden = true)));
+      const abrir = (sim: boolean) => {
+        m.hidden = !sim;
+        b.setAttribute("aria-expanded", String(sim));
+        b.setAttribute("aria-label", sim ? "Fechar menu" : "Abrir menu");
+        document.documentElement.classList.toggle("menu-aberto", sim); // trava a página atrás do menu
+      };
+      b.addEventListener("click", () => abrir(m.hidden));
+      m.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => abrir(false)));
+      addEventListener("keydown", (e) => e.key === "Escape" && !m.hidden && abrir(false));
+      matchMedia("(min-width: 1024px)").addEventListener("change", (e) => e.matches && abrir(false));
+      document.addEventListener("astro:before-swap", () => abrir(false));
       // A cada página: marca o item do menu e anima o que entra na tela.
       document.addEventListener("astro:page-load", () => {
         document.querySelectorAll<HTMLAnchorElement>("[data-nav]").forEach((a) => a.toggleAttribute("data-atual", location.pathname.startsWith(a.pathname)));

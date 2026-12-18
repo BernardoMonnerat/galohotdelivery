@@ -23,7 +23,7 @@ const faq = [
         <li class={`relative overflow-hidden rounded-[2rem] border p-8 ${i === 2 ? "border-primary bg-primary/10" : "border-border bg-card"}`}>
           <span aria-hidden="true" class="absolute -right-3 -top-5 font-jp text-[7rem] font-black leading-none text-primary/15">{["半", "全", "特"][i]}</span>
           <p class="relative text-sm font-semibold uppercase tracking-[.2em] text-primary">{r.nome.replace("Rodízio ", "")}</p>
-          <p class="relative mt-3 font-display text-5xl tabular-nums">{brl(r.preco)}</p>
+          <p class="relative mt-3 font-display text-[clamp(2.2rem,10vw,3rem)] tabular-nums">{brl(r.preco)}</p>
           <p class="relative mt-2 text-sm text-muted-foreground">no salão</p>
         </li>
       ))}

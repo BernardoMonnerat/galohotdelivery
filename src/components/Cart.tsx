@@ -105,7 +105,7 @@ export default function Cart() {
   return (
     <>
       <button onClick={() => actions.openCart(true)} data-pedido
-        className={`fixed bottom-5 right-5 z-50 flex items-center gap-3 rounded-full bg-botao py-3 pl-4 pr-5 font-semibold text-white shadow-[0_18px_40px_-12px] shadow-primary/60 transition ${bump ? "scale-110" : "scale-100"}`}>
+        className={`fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-50 flex items-center gap-3 rounded-full bg-botao py-3 pl-4 pr-5 font-semibold text-white shadow-[0_18px_40px_-12px] shadow-primary/60 transition ${bump ? "scale-110" : "scale-100"}`}>
         <ShoppingBag className="size-5" />
         <span className="tabular-nums">{itens ? <><span className="sr-only">Seu pedido: </span>{itens} · {brl(sub)}</> : "Seu pedido"}</span>
       </button>
@@ -192,23 +192,23 @@ export default function Cart() {
                     {f.pag === "pix" && <p className="text-xs text-muted-foreground">A chave Pix aparece na página do pedido assim que a Galo Hot aceitar, já com o valor da entrega.</p>}
                     <input className={input()} placeholder="Observação (ex.: sem cebolinha)" value={f.obs} onChange={muda("obs")} aria-label="Observação" />
                   </fieldset>
+                  {modo === "entrega" && <p className="text-xs text-muted-foreground">A Galo Hot confirma a taxa do seu bairro ao aceitar o pedido, e ela aparece na página de acompanhar.</p>}
+                  {SITE.pedidosEmTeste && <p className="rounded-xl border border-white/10 px-3 py-2 text-xs text-muted-foreground">Versão de demonstração: os pedidos chegam no painel de teste da Galo Hot e ainda não são preparados.</p>}
                 </>
               )}
             </div>
 
             {cart.length > 0 && (
-              <footer className="space-y-3 border-t border-border bg-card px-5 py-4">
+              <footer className="space-y-2.5 border-t border-border bg-card px-5 py-3.5 pb-[max(.875rem,env(safe-area-inset-bottom))]">
                 <dl className="space-y-1 text-sm">
                   <div className="flex justify-between text-base font-semibold"><dt>Itens</dt><dd className="tabular-nums">{brl(sub)}</dd></div>
-                  <div className="flex justify-between text-muted-foreground"><dt>{modo === "entrega" ? "Entrega" : "Retirada"}</dt><dd>{modo === "entrega" ? `${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)}, conforme o bairro` : "grátis"}</dd></div>
+                  <div className="flex justify-between gap-3 text-muted-foreground"><dt>{modo === "entrega" ? "Entrega" : "Retirada"}</dt><dd className="text-right">{modo === "entrega" ? `${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)}, pelo bairro` : "grátis"}</dd></div>
                 </dl>
-                {modo === "entrega" && <p className="text-xs text-muted-foreground">A Galo Hot confirma a taxa do seu bairro ao aceitar o pedido.</p>}
                 {pausada ? (
                   <p className="rounded-xl bg-primary/15 px-3 py-2 text-xs text-red-200">A Galo Hot pausou os pedidos pelo site agora. Chame no WhatsApp {SITE.telefoneVisivel}.</p>
                 ) : !st.aberto && (
-                  <p className="rounded-xl bg-primary/10 px-3 py-2 text-xs text-red-200">Estamos fechados agora{st.prox ? `. ${st.prox}` : ""}. Você pode enviar e o pedido entra na fila da abertura.</p>
+                  <p className="text-xs text-red-200">Fechado agora{st.prox ? ` · ${st.prox.replace("Abre", "abre")}` : ""}: o pedido entra na fila da abertura.</p>
                 )}
-                {SITE.pedidosEmTeste && <p className="rounded-xl border border-white/10 px-3 py-2 text-xs text-muted-foreground">Versão de demonstração: os pedidos chegam no painel de teste da Galo Hot e ainda não são preparados.</p>}
                 {erro && <p role="alert" className="rounded-xl bg-primary/15 px-3 py-2 text-sm text-red-200">{erro}</p>}
                 <button disabled={enviando || pausada} onClick={enviar}
                   className="flex w-full items-center justify-center gap-2 rounded-full bg-botao px-6 py-3.5 font-semibold text-white transition enabled:hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50">

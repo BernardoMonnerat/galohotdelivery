@@ -13,7 +13,7 @@ const FAIXA = ["寿司 sushi", "巻き maki", "刺身 sashimi", "手巻き temak
 const passos = [
   { jp: "一", t: "Escolha", d: "Pegue um prato da esteira, um combo pronto, monte o seu peça por peça ou deixe o site sugerir sua noite." },
   { jp: "二", t: "Confira", d: "Seu pedido aparece com o subtotal. Escolha entrega ou retirada e a forma de pagamento." },
-  { jp: "三", t: "Envie", d: "O pedido vai pronto e organizado para o WhatsApp da Galo Hot, que confirma a taxa e o tempo." },
+  { jp: "三", t: "Acompanhe", d: "Envie pelo site e acompanhe ao vivo: a Galo Hot aceita, confirma a taxa e o tempo, e avisa quando sai para entrega." },
 ];
 // mosaico: as categorias principais em cartões grandes, as outras menores
 const MOSAICO = ["combos", "hot-roll", "uramaki", "joe", "temaki", "niguiri-e-sashimi", "harumaki", "porcoes"].map(porSlug);
@@ -40,7 +40,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="eyebrow reveal">Cardápio · <span class="font-jp tracking-[.3em]">お品書き</span></p>
-          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">O que vai ser<br /><span class="text-primary">hoje?</span></h2>
+          <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)] leading-[.95]">O que vai ser<br /><span class="text-primary">hoje?</span></h2>
         </div>
         <a href="/cardapio/" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Cardápio completo →</a>
       </div>
@@ -50,9 +50,9 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
             <a href={`/cardapio/${c.slug}/`} class="group relative block size-full overflow-hidden rounded-3xl border border-border">
               <img src={i === 0 ? capaDe(c).replace("/fotos/", "/fotos-g/") : capaDe(c)} alt="" loading="lazy" decoding="async" width={i === 0 ? 900 : 480} height={i === 0 ? 900 : 480} class="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-110" />
               <span class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/10 transition group-hover:via-black/10"></span>
-              <span aria-hidden="true" class={`vertical absolute right-4 top-4 font-jp font-black text-white/90 drop-shadow-lg transition duration-500 group-hover:text-primary ${i === 0 ? "text-5xl" : "text-2xl"}`}>{c.jp}</span>
-              <span class="absolute bottom-4 left-5 right-14">
-                <span class={`block font-display leading-none ${i === 0 ? "text-4xl sm:text-5xl" : "text-xl sm:text-2xl"}`}>{c.titulo}</span>
+              <span aria-hidden="true" class={`vertical absolute right-4 top-4 font-jp font-black text-white/90 drop-shadow-lg transition duration-500 group-hover:text-primary ${i === 0 ? "text-5xl" : "text-xl sm:text-2xl"}`}>{c.jp}</span>
+              <span class={`absolute bottom-4 left-4 sm:left-5 ${i === 0 ? "right-16" : "right-4 sm:right-12"}`}>
+                <span class={`block font-display leading-none [overflow-wrap:anywhere] ${i === 0 ? "text-[clamp(1.9rem,8vw,3rem)]" : "text-[clamp(1.05rem,4.6vw,1.5rem)]"}`}>{c.titulo}</span>
                 <span class="mt-1 block text-xs text-white/70">{c.itens.length} opções · a partir de {brl(Math.min(...c.itens.map((x) => x.preco)))}</span>
               </span>
             </a>
@@ -72,7 +72,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
     <p aria-hidden="true" class="vertical pointer-events-none absolute -left-4 top-6 whitespace-nowrap font-jp text-[clamp(5rem,12vw,10rem)] font-black leading-none text-primary/10">今夜</p>
     <div class="relative mx-auto max-w-7xl px-5">
       <p class="eyebrow reveal">Monte sua noite · <span class="font-jp tracking-[.3em]">今夜のおすすめ</span></p>
-      <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">Não sabe quanto pedir?<br /><span class="text-primary">A gente monta.</span></h2>
+      <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)] leading-[.95]">Não sabe quanto pedir?<br /><span class="text-primary">A gente monta.</span></h2>
       <p class="reveal mt-4 max-w-xl text-muted-foreground">Quantas pessoas, quanta fome e qual estilo: o site sugere os combos certos, com bebida e preço por pessoa.</p>
       <div class="mt-12"><MonteSuaNoite client:visible /></div>
     </div>
@@ -84,7 +84,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="eyebrow">Novidades · <span class="font-jp tracking-[.3em]">新作</span></p>
-          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">Acabou de chegar</h2>
+          <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)] leading-[.95]">Acabou de chegar</h2>
         </div>
         <a href="/cardapio/novidades/" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Todas as novidades →</a>
       </div>
@@ -99,7 +99,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
     <div class="relative mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:py-24 lg:grid-cols-[1fr_auto]">
       <div>
         <p class="eyebrow">Rodízio no salão · <span class="font-jp tracking-[.3em]">食べ放題</span></p>
-        <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">{SITE.rodizioDias},<br /><span class="text-primary">à vontade.</span></h2>
+        <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)] leading-[.95]">{SITE.rodizioDias},<br /><span class="text-primary">à vontade.</span></h2>
         <p class="mt-4 text-white/80">A partir de {brl(RODIZIO[0].preco)} no Trade Center de Cordeiro.</p>
         <a href="/rodizio/" class="mt-6 inline-block rounded-full bg-botao px-7 py-4 font-semibold text-white">Ver opções do rodízio</a>
       </div>
@@ -113,7 +113,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="eyebrow">Instagram</p>
-          <h2 class="mt-3 font-display text-5xl leading-[.95] md:text-6xl">@galohotdelivery</h2>
+          <h2 class="mt-3 font-display text-[clamp(1.4rem,7vw,3.75rem)] leading-[.95]">@galohot<wbr />delivery</h2>
         </div>
         <a href={SITE.instagram} target="_blank" rel="noopener" class="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold transition hover:border-primary hover:text-primary">Seguir no Instagram</a>
       </div>
@@ -125,7 +125,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
   <section class="bg-black/40 py-16 sm:py-24">
     <div class="mx-auto max-w-7xl px-5">
       <p class="eyebrow reveal">Como pedir</p>
-      <h2 class="mt-3 font-display text-5xl md:text-6xl">Três passos</h2>
+      <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)]">Três passos</h2>
       <ol class="swipe mt-10 grid gap-6 md:grid-cols-3">
         {passos.map((p) => (
           <li class="relative overflow-hidden rounded-3xl border border-border bg-card p-7">
@@ -143,7 +143,7 @@ const novidades = porSlug("novidades").itens.filter((i) => i.foto).slice(0, 8);
     <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1.3fr]">
       <div>
         <p class="eyebrow">Dúvidas</p>
-        <h2 class="mt-3 font-display text-5xl md:text-6xl">Perguntas<br /><span class="text-primary">frequentes</span></h2>
+        <h2 class="mt-3 font-display text-[clamp(2.1rem,10.5vw,3.75rem)]">Perguntas<br /><span class="text-primary">frequentes</span></h2>
         <p class="mt-5 text-white/80">{SITE.endereco} · {SITE.cidade} – {SITE.uf}</p>
         <div class="mt-6 flex flex-wrap gap-3">
           <a href={waLink("Olá, Galo Hot! Vim pelo site.")} target="_blank" rel="noopener" class="rounded-full bg-[#25d366] px-6 py-3 font-semibold text-black">WhatsApp {SITE.telefoneVisivel}</a>

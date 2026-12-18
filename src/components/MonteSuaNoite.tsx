@@ -90,7 +90,7 @@ export default function MonteSuaNoite() {
 
         <fieldset>
           <legend className="flex items-baseline gap-3"><span className="font-jp text-3xl text-primary">腹</span><span className="font-display text-xl">Quanta fome?</span></legend>
-          <div className="mt-4 grid grid-cols-3 gap-2">
+          <div className="mt-4 grid grid-cols-1 gap-2 min-[360px]:grid-cols-3">
             {FOME.map((f) => (
               <button key={f.id} onClick={() => { setFome(f.id); setPp(f.pp); }} aria-pressed={fome === f.id} className={chip(fome === f.id)}>
                 <span className="block font-jp text-lg text-primary">{f.jp}</span>
@@ -100,14 +100,14 @@ export default function MonteSuaNoite() {
           </div>
           <label className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
             <span className="shrink-0">Peças por pessoa</span>
-            <input type="range" min={8} max={40} value={pp} onChange={(ev) => setPp(Number(ev.target.value))} className="w-full accent-[#fc2420]" />
+            <input type="range" min={8} max={40} value={pp} onChange={(ev) => setPp(Number(ev.target.value))} className="h-8 w-full accent-[#fc2420]" />
             <b className="w-8 shrink-0 text-right text-foreground tabular-nums">{pp}</b>
           </label>
         </fieldset>
 
         <fieldset>
           <legend className="flex items-baseline gap-3"><span className="font-jp text-3xl text-primary">好み</span><span className="font-display text-xl">Qual estilo?</span></legend>
-          <div className="mt-4 grid grid-cols-3 gap-2">
+          <div className="mt-4 grid grid-cols-1 gap-2 min-[360px]:grid-cols-3">
             {ESTILO.map((x) => (
               <button key={x.id} onClick={() => setEstilo(x.id)} aria-pressed={estilo === x.id} className={chip(estilo === x.id)}>
                 <span className="block font-jp text-lg text-primary">{x.jp}</span>
@@ -150,12 +150,12 @@ export default function MonteSuaNoite() {
               </li>
             )}
           </ul>
-          <div className="mt-5 flex items-end justify-between">
+          <div className="mt-5 flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
             <div>
               <p className="font-display text-5xl leading-none tabular-nums">{pecas}<span className="ml-1 text-lg text-white/60">peças</span></p>
               <p className="mt-1 text-xs text-muted-foreground">{brl(total / pessoas)} por pessoa</p>
             </div>
-            <p className="text-3xl font-semibold tabular-nums">{brl(total)}</p>
+            <p className="text-[clamp(1.6rem,7vw,1.875rem)] font-semibold tabular-nums">{brl(total)}</p>
           </div>
           <button onClick={colocar} className="mt-6 w-full rounded-full bg-botao px-6 py-4 font-semibold text-white transition hover:brightness-110">Quero essa noite</button>
           <p className="mt-3 text-center text-xs text-muted-foreground">Sugestão do site com os combos do cardápio. Dá para mudar tudo no pedido.</p>

@@ -81,7 +81,7 @@ export default function Painel() {
 
   if (entrou === null) return <p className="p-10 text-center text-muted-foreground">Carregando…</p>;
   if (!entrou) return (
-    <form onSubmit={entrar} className="mx-auto mt-24 max-w-sm space-y-4 rounded-3xl border border-border bg-card p-8">
+    <form onSubmit={entrar} className="mx-4 mt-24 max-w-sm space-y-4 sm:mx-auto rounded-3xl border border-border bg-card p-8">
       <p className="font-jp text-3xl text-primary">厨房</p>
       <h1 className="font-display text-3xl">Painel da Galo Hot</h1>
       <p className="text-sm text-muted-foreground">Os pedidos feitos pelo site chegam aqui. Entre com a chave do restaurante.</p>

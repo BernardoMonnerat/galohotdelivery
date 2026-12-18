@@ -44,7 +44,8 @@ body { background: var(--color-background); color: var(--color-foreground); font
 }
 
 /* ---------- Abertura: ガロ・ホット gigante ---------- */
-.jp-grande { font-size: clamp(4.2rem, 15.5vw, 13.5rem); }
+.jp-grande { font-size: clamp(3rem, 13vw, 13.5rem); }
+@media (min-width: 768px) { .jp-grande { font-size: clamp(4.2rem, 15.5vw, 13.5rem); } } /* no computador fica como antes */
 .jp-titulo { gap: .02em; }
 .jp-letra {
   display: inline-block; position: relative;
@@ -129,6 +130,7 @@ body { background: var(--color-background); color: var(--color-foreground); font
 /* item do menu da página atual */
 [data-nav][data-atual] { color: var(--color-primary); }
 [data-nav][data-atual]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: var(--color-primary); }
+.menu-cheio [data-nav][data-atual]::after { display: none; }
 
 /* troca de página: a nova página nasce de um círculo vermelho, como o sol do logo */
 ::view-transition-old(root) { animation: velha .5s ease both; }
@@ -156,3 +158,20 @@ body { background: var(--color-background); color: var(--color-foreground); font
 .pedido-pulsa { animation: pedidoPulsa 1.6s ease-in-out infinite; }
 @keyframes pedidoPulsa { 50% { box-shadow: 0 0 0 10px rgb(252 36 32 / 0); } 0%, 100% { box-shadow: 0 0 0 0 rgb(252 36 32 / .55); } }
 @media (prefers-reduced-motion: reduce) { .pedido-pulsa { animation: none; } }
+
+/* Menu do celular em tela inteira */
+html.menu-aberto, html.menu-aberto body { overflow: hidden; }
+html.menu-aberto [data-pedido] { display: none; } /* o botão do pedido não fica por cima do menu */
+.menu-cheio:not([hidden]) .menu-item { animation: menuEntra .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * .05s + .05s); }
+.menu-cheio:not([hidden]) .menu-sol { animation: menuSol .9s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes menuSol { from { opacity: 0; transform: scale(.7); } }
+@keyframes menuEntra { from { opacity: 0; transform: translateY(18px); } }
+#menu-btn path { transition: transform .3s ease, opacity .2s ease; transform-origin: 12px 12px; }
+#menu-btn[aria-expanded="true"] .menu-l1 { transform: translateY(5px) rotate(45deg); }
+#menu-btn[aria-expanded="true"] .menu-l2 { opacity: 0; }
+#menu-btn[aria-expanded="true"] .menu-l3 { transform: translateY(-5px) rotate(-45deg); }
+@media (prefers-reduced-motion: reduce) { .menu-cheio .menu-item, .menu-cheio .menu-sol { animation: none !important; } }
+
+/* Rede de segurança: nada pode criar rolagem para o lado no celular (a faixa preta à direita que o cliente viu).
+   "clip" corta sem quebrar o cabeçalho e as barras que grudam no topo (sticky), ao contrário de "hidden". */
+html, body { overflow-x: clip; }

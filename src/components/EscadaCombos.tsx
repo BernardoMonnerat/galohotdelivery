@@ -26,7 +26,7 @@ export default function EscadaCombos() {
         <label className="mt-6 block">
           <span className="sr-only">Quantas peças</span>
           <input type="range" min={0} max={COMBOS.length - 1} value={k} onChange={(e) => setK(Number(e.target.value))}
-            aria-valuetext={`${c.pecas} peças, ${brl(c.preco)}`} className="w-full accent-[#fc2420]" />
+            aria-valuetext={`${c.pecas} peças, ${brl(c.preco)}`} className="h-8 w-full accent-[#fc2420]" />
         </label>
         <p className="mt-2 text-sm text-muted-foreground">Arraste para escolher o tamanho do combo.</p>
       </div>
@@ -36,12 +36,12 @@ export default function EscadaCombos() {
         <p className="mt-2 font-display text-[5.5rem] leading-none tabular-nums">{c.pecas}<span className="ml-2 text-2xl text-white/60">peças</span></p>
         <p className="mt-1 text-lg">{c.nome}</p>
         {c.desc && <p className="mt-1 text-sm text-muted-foreground">{c.desc}</p>}
-        <div className="mt-6 flex items-end justify-between border-t border-border pt-5">
+        <div className="mt-6 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 border-t border-border pt-5">
           <div>
-            <p className="text-3xl font-semibold tabular-nums">{brl(c.preco)}</p>
+            <p className="text-[clamp(1.6rem,7vw,1.875rem)] font-semibold tabular-nums">{brl(c.preco)}</p>
             <p className="text-xs text-muted-foreground">{brl(c.preco / c.pecas!)} por peça</p>
           </div>
-          <button onClick={() => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco, ref: { tipo: "item", id: c.id } })} className="rounded-full bg-botao px-6 py-3 font-semibold text-white transition hover:brightness-110">Quero esse</button>
+          <button onClick={() => actions.add({ titulo: c.nome, detalhes: [], unit: c.preco, ref: { tipo: "item", id: c.id } })} className="whitespace-nowrap rounded-full bg-botao px-6 py-3 font-semibold text-white transition hover:brightness-110">Quero esse</button>
         </div>
       </div>
     </div>

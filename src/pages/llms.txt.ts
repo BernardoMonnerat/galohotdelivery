@@ -17,7 +17,7 @@ export function GET() {
     `- [Onde estamos](${SITE.url}/onde-estamos/)`,
     ``,
     `## Entrega`,
-    `Taxa de ${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)} conforme a distância; tempo de ${SITE.tempo}. Pedido pelo site vai para o WhatsApp.`,
+    `Taxa de ${brl(SITE.taxaMin)} a ${brl(SITE.taxaMax)} conforme a distância; tempo de ${SITE.tempo}. Pedido feito direto no site, com acompanhamento ao vivo.`,
     ``,
     `## Rodízio`,
     ...RODIZIO.map((r) => `- ${r.nome}: ${brl(r.preco)}`),

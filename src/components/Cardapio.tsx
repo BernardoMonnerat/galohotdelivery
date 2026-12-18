@@ -43,7 +43,7 @@ export default function Cardapio() {
           <section key={c.id} id={c.slug} className="scroll-mt-40 pt-14">
             <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
               <h2 className="flex items-baseline gap-4"><span aria-hidden="true" className="font-jp text-4xl font-bold text-primary">{c.jp}</span><span className="font-display text-3xl sm:text-4xl">{c.titulo}</span></h2>
-              <a href={`/cardapio/${c.slug}/`} className="text-sm font-semibold text-primary hover:underline">Ver página de {c.titulo.toLowerCase()} →</a>
+              <a href={`/cardapio/${c.slug}/`} className="inline-block py-2.5 text-sm font-semibold text-primary hover:underline">Ver página de {c.titulo.toLowerCase()} →</a>
             </div>
             <Produtos itens={c.itens} kanji={c.jp} />
           </section>
